@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T12:01:25+09:00",
-  "generated_at_utc": "2026-11-28T03:01:25+00:00",
+  "generated_at": "2026-11-29T10:48:23+09:00",
+  "generated_at_utc": "2026-11-29T01:48:23+00:00",
   "prices": {
     "005930.KS": {
       "label": "삼성전자",
@@ -4661,244 +4661,172 @@
   },
   "news": [
     {
-      "title": "Micron Stock Is Jumping but There’s Bad News on Memory Prices",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03a3R5bkdkT2gwM2wxcVVqVFgzaVEwUmF6bXUyNk9xSGxJRGFaV1lWRE5KT1BDVlpQMHVnaU95c3ljeUdsbE9IdVVKTnZiZ2V1eHphdnBHd2ZTS0VZUkZnSU50cWs5UHRZMENNNzEtZDEwQjNBYXc?oc=5",
-      "published": "Fri, 27 Nov 2026 14:58:00 GMT",
-      "source": "Barron's"
+      "title": "12초에 오렌지 1개…24시간 과일 수확하는 'AI 드론'",
+      "link": "https://www.etnews.com/20261127000321",
+      "published": "Sun, 29 Nov 2026 10:30:00 +0900",
+      "source": "전자신문"
     },
     {
-      "title": "Semiconductor chips are the new oil. Here's why",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeWJNUmR4b0VWNEhyVVRaQkNHWmZBMDhHYm9qUjRaMHdTVmgtWHZZOFlNdzN3eklwM29DN2NUWGxMVFdCd1I3TlJ4dGoydVJNRmI4WHJWZlhzNFBmOUp4MUhuVjBiU0l4MjdVNkRVS2lIQjFic3BlRl90enRxQmRqdzhJMnkxbkNMN1HSAY8BQVVfeXFMTTh1ZHNGeGg5dVAtMHlRYkxlYnlfWHI0T1ZleEJZNlByLWl3c0VKODlUekhuRzd0R2F0TzVoTXA1SkFmam1KRXBGS090bHpuVVh5RmFCQmQ2ZjdrV1RETFQzeThQUUg0bDE5dXkyN0dzdTVqLVNtNmVRRWdKQ2JPSmM0azYxT3JFTW1zXzZWNVk?oc=5",
-      "published": "Thu, 26 Nov 2026 13:19:25 GMT",
-      "source": "CNBC"
+      "title": "AI 데이터센터 메가프로젝트 시동…GS, 1.2GW 동해센터 첫삽",
+      "link": "https://www.etnews.com/20261128000032",
+      "published": "Sat, 28 Nov 2026 17:10:58 +0900",
+      "source": "전자신문"
     },
     {
-      "title": "Micron CEO Expects Memory Shortages to Worsen in 2028, but TrendForce Sees Prices Falling",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbmgwc21hdHg3M1A0M3VZTXB1WnUtM3ZRY0tiYk1TVFVLUHZyYW5ENHVkX29lNGZBdm00ZmhjMjBrV1BJQ05NVVVSekJTTW03MGJHaHlIbjdFR083bU5VTlpUQ09Vd3psOFZla0g2UlZhZ1NLSUtNREtta0VOeHVhaXpaY3V2Q1JIOTFzajFVU0tyeFp5cnBRR1RzeU1QN2VXQUE?oc=5",
-      "published": "Fri, 27 Nov 2026 18:15:06 GMT",
-      "source": "Yahoo Finance"
+      "title": "[차이나 브리프] TSMC, 대만 7개 협력사와 선단공정 및 패키징 협력",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=58522",
+      "published": "2026-07-20 07:26:14",
+      "source": "디일렉"
     },
     {
-      "title": "Trump to visit site for new semiconductor factory in Arizona",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZFB3eXlkekEteWlzbkNUVm9nUi1lVC1TcGM5OVk2bUF0dzhCcThMNWFRLWdXYTl1ak4ydmRVcnpGc2k5Y0dXbWtTS3JscHp4bTQzNHlyZjVRUHhyOUh5X1lqVks0QlBfaVhZREJfeVltZUFKZkozeENlMjctdDBLUVFTXzdXZUt4dmdBWGJNbldacTlxUkVpSjZaRl9yRHdBS1Q5eA?oc=5",
-      "published": "Fri, 27 Nov 2026 20:30:00 GMT",
-      "source": "The Washington Post"
+      "title": "[차이나 브리프] SK하이닉스의 웨이퍼 캐파 확대…공급과잉 우려 없다",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=58126",
+      "published": "2026-07-10 08:51:21",
+      "source": "디일렉"
     },
     {
-      "title": "Trump to visit groundbreaking for semiconductor manufacturer that supplies Nvidia",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWUdjZHEtamo1cF80S3dpX1JYaWdORUJDSXhaTzlfRWJNam1CZ3pXdGVtTGJNSGR1TzJBLU5NdVlXR05za21LYWw3WGF2Z2xFTDZBc0xnUWxlZlotRWl3MVdwdUdYWmFHa1JzUEpIcVgwZWswWkU3MzBmM3phOUFYXzN0b2_SAYoBQVVfeXFMTm53MkdRcUtTRHFSVUFocWo0U2JzanlSdjFQNk1qNExfVTdlOERCSm1HU3lLdkZtb0hYM3dRNGVKWlNnSDE4X19UUnJQVUptRzlYWFF2c3lqUHQzOWpsSk4wdWgxY2ZqLW9XdmIwT2FtNUxxaGJBakI1bDhMVU9CNzR6TU1nbl92YnFR?oc=5",
-      "published": "Fri, 27 Nov 2026 18:49:00 GMT",
-      "source": "The Hill"
+      "title": "[차이나 브리프] 화웨이 반도체는 앞만 보고 달린다",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=57499",
+      "published": "2026-06-26 08:30:20",
+      "source": "디일렉"
     },
     {
-      "title": "Gyeonggi Province Holds Forum on Quantum and Semiconductor Industry Cooperation",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNVp6SktNbjY3aEVLSG1aTDJHaXRSbWNFMFZmQm5ENkZXeHZtam90ZVAtd1l3WmdKUDFVMk9FOENPQTlOVEl3c2Nad1VhTExaQjBjdVh4cnJfMmVDOXg4MkVQMFR6R1hOMWtQRUFyZ1BFNzhYYTZWSDNqQWhaSGdfMzZHamdlZnpuSFVlU3EyMDBjNkJDdXNUaW53?oc=5",
-      "published": "Fri, 27 Nov 2026 16:10:53 GMT",
-      "source": "The Quantum Insider"
+      "title": "[차이나 브리프] TSMC, CoPoS 협력사 통제 강화",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=56702",
+      "published": "2026-06-05 07:44:35",
+      "source": "디일렉"
     },
     {
-      "title": "Why Is Micron Stock Jumping Today?",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNc2tBak9GbGducUhqek1hTEwzWU9Yd3ctRVdvamd6R2NJX0ZrZGhrUUMyVmVDeVhnNVlodzVFZFgyc1NKSGUyTkEzOHRTTTJQWGZTWnZhV245OG5JSGk5Y0JaWjNGUWhLLWxjUDlzRGRpZnNwbHM3MUhmWmtzVjR1RzBTTXlMZkdjSjRzalA3VQ?oc=5",
-      "published": "Fri, 27 Nov 2026 14:01:33 GMT",
-      "source": "Benzinga"
+      "title": "[차이나 브리프] SK하이닉스 지원으로 급성장하는 중국 메모리 기업",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=43133",
+      "published": "2025-11-26 09:35:13",
+      "source": "디일렉"
     },
     {
-      "title": "A 60-Year-Old Who Bought 1,000 Micron Shares at $192 Just Watched Jim Cramer's Investing Club Call It 'Comically Cheap.' Here's What's Left of His $1 Million Gain",
-      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOdkVzRlVONHRlRFg5aDV4S1BfV1MtZ1ZDcTRhc1ZyU0pVdHpjYkg0UWx0MzlDSnhkaW01aUxNZG1XSUc4QnF5MHc4YUw5bXpscExUUmZkMmlBVjdqTm9EajVsYlZiOVJ5QmwzS0d0OTlFQVh2VmtYeUN3RlZyQVRQNlVuTEVxeTNMWGdXSlE4MU1qclFpRW0xWHNaOVFUSWo1cEpLQ293SGhhOHU4OEVjTjNSbjRBbC02a1d6c0k5cVNicnRzWktRZGN1V05FYzloU1ZvNGhVc0tjWjhwc1QwT3JRbUxpc0xhSTNuUEdsa3RWMm5YUUMtT2RwSnlWNGNsenBzT0MxNjFFdHRyWU5UTHVrcGxjN2I4Y2NYSV9mamY5d2c?oc=5",
-      "published": "Sat, 28 Nov 2026 00:41:00 GMT",
-      "source": "24/7 Wall St."
+      "title": "[차이나 브리프] TSMC, 미국에 대규모 투자 논의",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=33034",
+      "published": "2025-03-18 09:44:11",
+      "source": "디일렉"
     },
     {
-      "title": "ON Semiconductor Corp. stock outperforms competitors on strong trading day",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZmJ4cW9aVUNsX2FlbmNPT3pmWWZ5RGk2NDJ5X1IzY0FJdWlUcWFtWXIxWmNKakIxUHRiVXJDM1MyRGlDWGxuSGlsX3R1cTlVWm5kXy1SQ2wzQlFjOUtoX3N5NTQ1c0pQSXFzT2R0aXhmLW56c28yd3BrNW9UQzZXX1dHXzFBSWN1amUtWFhMbmVrYjVDb1JGamZIc3U5Xzd3UGFfTUthTmVHNU1CVmVYVkJOdHZ2NkE2NUVVZFo5Q0V1bEFCMlRLNVRrQVJ3Zw?oc=5",
-      "published": "Fri, 27 Nov 2026 21:31:00 GMT",
-      "source": "MarketWatch"
+      "title": "[차이나 브리프] TSMC, 2나노 고객사로 애플·엔비디아 이미 확보",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=26018",
+      "published": "2024-03-18 09:37:32",
+      "source": "디일렉"
     },
     {
-      "title": "Micron: 3.9x Earnings Is Insane (NASDAQ:MU)",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vN3lPN3E2NXNlLVJsbG1US1lCd1doa21VcEI5ckZ2Q1pVaGkxbVd2QWYzbkJ4NHlZTUtwT25sTHlSSjdjc2pSVlFfS05IN3lXc3NFRW95bGZzOGhSbVJDX0tMdVpRRnVPTEdYNER3YUxYckluRGlpU3BkTQ?oc=5",
-      "published": "Fri, 27 Nov 2026 16:56:07 GMT",
-      "source": "Seeking Alpha"
+      "title": "[차이나 브리프] TSMC 미국 공장 난항 원인",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=25357",
+      "published": "2024-02-20 09:32:32",
+      "source": "디일렉"
     },
     {
-      "title": "U.S. MATCH Act Puts Semiconductor Inspection in Focus",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZXJ2c24tckhFZmhURmZlNFhvRUROMEdXdVctTEl1MTViOUxOYllYNXFPbHVrUVNDcnp0YjN5NzR4cm1aMDR3UHNJRkpIQ3ZHMzhSMFh4LWJnaDRiaE1fd05MOVF5VDdCZEYzdC1HVTMyTEtWeE5vTF9DeGNDMk05VUpLUEJ6ZnRMLWUwVkM0Wi1vMVFVaWVJ?oc=5",
-      "published": "Fri, 27 Nov 2026 16:26:58 GMT",
-      "source": "EE Times"
+      "title": "[차이나 브리프] TSMC도 중국 장비 수출 허가",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=23466",
+      "published": "2023-11-17 12:05:18",
+      "source": "디일렉"
     },
     {
-      "title": "Trump to visit Arizona manufacturer of semiconductor chips, including Nvidia's",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb2dNdkwwaDE2YkhqYkRWTjJqNWozQzM1dmc2Ymg5TUR6eEVIYVZiaE5YXzNMVGg3Zm1yZW1YRzd4eTBsaGJaeWdnV1JYb2R1U05Hak9TbGdhY0xjaWJpTktHbnlPbXdwRjFZWktOdXU0ZlRXNkNsd0ZXQUczQkY3Rll1Zi1GdEtfOFJOTw?oc=5",
-      "published": "Thu, 26 Nov 2026 21:46:00 GMT",
-      "source": "CBS News"
+      "title": "[차이나 브리프] 삼성전자의 AMD 파운드리 수주",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=22711",
+      "published": "2023-09-25 09:02:53",
+      "source": "디일렉"
     },
     {
-      "title": "Electronics manufacturers set up memory 'war rooms' to find, lock in DRAM supplies amid worst shortage in history — employees scour eBay, contact hundreds of brokers, and snap up even small batches of just 5 to 12 units",
-      "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPOUU5cEVYSFE5TGZGZVRKRnJmTWREV0N4WkNwazdMbjhmVVNETlhuNWhKZnAzamhLdTY0enE5ajV3T0hlNDRjaGdPTnk1YUczbDkwQ2x2MmxSblQwb1NnOVhoaHFxbktNTlkxV0hmcVRncGU3THpkVi12ZHFWOGJ0b0I3UktJVmZDVUlCMzRUcWxETWlqaFdRVXNZaTJfcjB0NUdjNndWemtaN05DZWgzY1oyNWlVZXVkblQybEcwTEIzaE5rM0NZSlFwZzViQ0lkZFljaVFRWTZhbDhvV25MSE1wUllUbWZYRUU3SnNsLUt3TTNicGxpRnhvODdZclM1UFpfWXR2eUlkbl9tbkt1SkRYdFpTZ3NsTGlIMnpLazhJZ1pRUmQtT3V2ZlA2MUdhQmgxYmhuRUxpV1J6ZkN6bEpURVFaTjg5bnU2MUVScldCaU50SWk0VUZtUTktME5waW96Rm90c04wb3p0cEp1LUdybTVkZGc?oc=5",
-      "published": "Thu, 26 Nov 2026 16:11:07 GMT",
+      "title": "xAI’s Colossus 2 – First Gigawatt Datacenter In The World, Unique RL Methodology, Capital Raise",
+      "link": "https://semianalysis.com/2025/09/16/xais-colossus-2-first-gigawatt-datacenter/",
+      "published": "Tue, 16 Sep 2025 17:38:01 +0000",
+      "source": "SemiAnalysis"
+    },
+    {
+      "title": "Huawei Ascend Production Ramp: Die Banks, TSMC Continued Production, HBM is The Bottleneck",
+      "link": "https://semianalysis.com/2025/09/08/huawei-ascend-production-ramp/",
+      "published": "Mon, 08 Sep 2025 09:54:57 +0000",
+      "source": "SemiAnalysis"
+    },
+    {
+      "title": "Amazon’s AI Resurgence: AWS & Anthropic’s Multi-Gigawatt Trainium Expansion",
+      "link": "https://semianalysis.com/2025/09/03/amazons-ai-resurgence-aws-anthropics-multi-gigawatt-trainium-expansion/",
+      "published": "Wed, 03 Sep 2025 20:55:46 +0000",
+      "source": "SemiAnalysis"
+    },
+    {
+      "title": "H100 vs GB200 NVL72 Training Benchmarks – Power, TCO, and Reliability Analysis, Software Improvement Over Time",
+      "link": "https://semianalysis.com/2025/08/20/h100-vs-gb200-nvl72-training-benchmarks/",
+      "published": "Wed, 20 Aug 2025 04:56:35 +0000",
+      "source": "SemiAnalysis"
+    },
+    {
+      "title": "Scaling the Memory Wall: The Rise and Roadmap of HBM",
+      "link": "https://semianalysis.com/2025/08/12/scaling-the-memory-wall-the-rise-and-roadmap-of-hbm/",
+      "published": "Tue, 12 Aug 2025 01:16:06 +0000",
+      "source": "SemiAnalysis"
+    },
+    {
+      "title": "Intel 18A Details & Cost, Future of DRAM 4F2 vs 3D, Backside Power Adoption (or Not), China’s FlipFET, Digital Twins from Atoms to Fabs, and More",
+      "link": "https://semianalysis.com/2025/07/21/vlsi2025/",
+      "published": "Mon, 21 Jul 2025 14:23:37 +0000",
+      "source": "SemiAnalysis"
+    },
+    {
+      "title": "This $419.99 Acer Swift Air 14 undercuts the $700 MacBook Neo",
+      "link": "https://www.tomshardware.com/pc-components/this-usd419-99-acer-swift-air-14-undercuts-the-usd700-macbook-neo-for-40-percent-off-you-get-a-120-hz-ips-display-aluminum-shell-and-21-hour-battery",
+      "published": "Sat, 28 Nov 2026 21:18:30 +0000",
       "source": "Tom's Hardware"
     },
     {
-      "title": "Micron Stock and Other Memory Plays Will Bear the Brunt of This AI Pain",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5WWnpuMjczNDRkNmZZNlFLVFM1YkZNUXlUcEY4YndVcTNvOWVGc2hwV2M2QWxaamxLc0g4QWdtY2gxZ0xxYTZqMnVmN1B6RVB4VTRRQXc2VzNKTFVTLXBfMUQzbEtZYlcwaDU4UVZoQkZrVXJ6NmZVNA?oc=5",
-      "published": "Wed, 25 Nov 2026 17:46:00 GMT",
-      "source": "Barron's"
+      "title": "Memory shortage could ease years earlier than RAM makers claim — TrendForce says RAM pricing will stabilize in 2027 and drop in 2028",
+      "link": "https://www.tomshardware.com/pc-components/dram/memory-shortage-could-ease-years-earlier-than-ram-makers-claim-trendforce-says-ram-pricing-will-stabilize-in-2027-and-drop-in-2028",
+      "published": "Sat, 28 Nov 2026 17:20:55 +0000",
+      "source": "Tom's Hardware"
     },
     {
-      "title": "Why Is Micron Technology Stock Surging Today?",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMDM2VUo4OEx2NGdYWjVmUUVmNkx4NWc0Q2lTQmhfQmdqUzMzSjFqSXpLdTY3VFNrNlZUTGlHdzZWU0lIWi1pNGpBb3kyMEw5c2ltQ1FUb1RqVjJnWjZlRFdYUFBSVERkQ05LV0ViVS04bFBvMmxueGtrSW5FcmlRTkRncnFZblFjT2Fud1lrbFVGZFhGdThZUDFKNWJOOG0zNFE?oc=5",
-      "published": "Fri, 27 Nov 2026 11:55:42 GMT",
-      "source": "Yahoo Finance"
+      "title": "Banned Nvidia Blackwell AI racks surface in China — data center tied to $14M loan and alleged spy Alice Huang",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang",
+      "published": "Sat, 28 Nov 2026 15:22:32 +0000",
+      "source": "Tom's Hardware"
     },
     {
-      "title": "Stocks snap from a $6 trillion washout to a $3.5 trillion surge as Nvidia, Micron, and SpaceX bounce back",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQnNIN21ZLWU4dTFmYXh6TnluRXFFY3cxNGJ6ZGZ3QnFTdmdVUF9POFExV01NQVM1Z2tTdW1KekwtOXlXeExfQmtWcVNLcE5TSEQ3Nnd5b0UxZVQ0SEVLeW1fOXFXbGxWVmlUaTE4SzZPQ01kaFAyS093VVlIaXRheHdiYVBnRndvUHRlaXlRYU56dmVGRkN4NkF0eC13R3k1VUk4eV94Q1YzY2R3akR6SXNMajV3RTNVQ2tHOU5QT3R1YU5JTFJ4eVRxSFlnelU1STFtSm5yRVdNUllYZ1F5UTJ4bWF2RzB5akFSNQ?oc=5",
-      "published": "Fri, 27 Nov 2026 18:32:22 GMT",
-      "source": "Yahoo Finance"
+      "title": "Caveman repurposes old mining rig for local AI, pools 72GB VRAM across mismatched GPUs",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/caveman-repurposes-old-mining-rig-for-local-ai-pools-72gb-vram-across-mismatched-gpus-pcie-x1-slot-hits-just-10-percent-load-while-running-a-120b-model",
+      "published": "Sat, 28 Nov 2026 14:00:00 +0000",
+      "source": "Tom's Hardware"
     },
     {
-      "title": "Jim Cramer Says Micron Stock Is “Comically Cheap” at About 3 Times Earnings",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTkNkQWRRRS1zTGJ3VDFkOUNkTmpqTTJ5aE5UZi1iY2lsTm9VX1pEZ1Z6T2tsd1pvN2w0Z05XV1dlckxaWHRVM01mblBqZEZxNlk5bU1fbjdCb3Brc0E2aFlROGp6QldQTWdnQXM3UEJxT1RVc2xMOVd0TFZoSGVSZGZKYTJmYjdDMVJEWU9KanRLNGRnbTVjaw?oc=5",
-      "published": "Thu, 26 Nov 2026 13:53:39 GMT",
-      "source": "Yahoo Finance"
+      "title": "AI enthusiast deletes Linux for a 24KB pure assembly OS that boots in 74 milliseconds",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
+      "published": "Sat, 28 Nov 2026 12:00:00 +0000",
+      "source": "Tom's Hardware"
     },
     {
-      "title": "Why It’s Hard to Write Off Micron (MU) Even with a Memory Peak in Sight",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMlZMTDkyMUVnbDlsaGtqX2l2OTJCQzZGdlRva1hZdGN3UmlpcTlzaW9JZE9UanZYQW02ZkhBLWVBNDVocEZ4RS1sMnVMMkR1b29Nekk5SVRyZlNTb09zazlBT25sVjVsSS1YaGNTcThNS3hxMW05UlhZRmRqV2wyZ2JZY19PZ2RDMGpFNERRQ0kyUGgy?oc=5",
-      "published": "Thu, 26 Nov 2026 21:00:00 GMT",
-      "source": "Yahoo Finance"
+      "title": "Hair dye that turns your head into a brain-computer interface",
+      "link": "https://www.tomshardware.com/peripherals/wearable-tech/hair-dye-that-turns-your-head-into-a-brain-computer-interface-ehair-coats-strands-in-conductive-polymers-to-amplify-eeg-signals-without-surgery",
+      "published": "Sat, 28 Nov 2026 11:00:00 +0000",
+      "source": "Tom's Hardware"
     },
     {
-      "title": "Why Micron Stock Dove Today",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY1pXeVliMG9QY3ZzQnYycmdHZHlLNjVhLWVvVlA2MDZRZWlrRjVidGpuczBXQ0VvZXhRN01RLXpfV0E1T3BNRnBvRmJBYUhkeUlRWHdvNmN4T1pDWVQ5SXY5a2RWbHJWZjBqbWI0UzJWWURzTGp4M2E2XzFWSkszREZTemFNSzJuSlB1TDF3cGFORnN0c1VB?oc=5",
-      "published": "Tue, 24 Nov 2026 16:47:52 GMT",
-      "source": "Yahoo Finance"
+      "title": "Corsair's Xeneon Edge PC touchscreen is $50 off in all colors",
+      "link": "https://www.tomshardware.com/pc-components/corsairs-xeneon-edge-pc-touchscreen-is-usd50-off-in-all-colors-tiny-14-5-inch-under-monitor-display-is-just-usd200",
+      "published": "Sat, 28 Nov 2026 10:30:00 +0000",
+      "source": "Tom's Hardware"
     },
     {
-      "title": "Why Micron Stock Just Dropped Again",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWkpQcm91R3l5eFo3OVEtQ2lXN2I2WmVhZmFFZ0hvN2RTZ2hWd1dwNDRveEEtQzBFV1hCLWZiUE1JNklNeVNIRUUwbTdvUklvNlNyWkFGT2VQSG5ia2k5QjNGeG5lQWJGdjVMRUZiQ1h6UE91OURpVUR6bDFUNjZ3SnVvNXp4M1Q4dzFjZmU3Yno2WkZzamd4aVl3?oc=5",
-      "published": "Wed, 25 Nov 2026 15:54:18 GMT",
-      "source": "Yahoo Finance"
+      "title": "Get a 29% discount on the 280,000-RPM MiaEpic Z3 electric air duster",
+      "link": "https://www.tomshardware.com/pc-components/get-a-29-percent-discount-on-the-280-000-rpm-miaepic-z3-electric-air-duster-keeping-your-pc-clean-doesnt-have-to-be-pricey",
+      "published": "Fri, 27 Nov 2026 19:20:00 +0000",
+      "source": "Tom's Hardware"
     },
     {
-      "title": "Nvidia, Micron, and Sandisk Trade at Half the S&P 500’s Forward P/E. They Are All Genius Buys.",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZDhySGlxeXBaWE1ncDJVOE9IUDg4aUthNFhndVJpVVdDYlZVUEthUTdmNUlsWkU4bFBqZUtZS2xqQWw0OWNEWG5yTFNSMVZrVXJ0MUl5eU4yY21ZR2h3NXo0VnhrRmZTdURoSzdHR0hjSjlla2FKT1VFaWlMUTh5SmRJbU0zRm1qTVBxWE5jUnd2N0IxZUthLTEtRVFDYWJOd3M0UXlnSVhMOG5ONEZJNi13VEgtZlFrV3ZncDE1NktubmhoQzdXYnl0R1pNUy1OM3FV?oc=5",
-      "published": "Fri, 27 Nov 2026 19:38:02 GMT",
-      "source": "The Motley Fool"
+      "title": "China’s AI hardware push is moving beyond GPUs to the PCBs underneath them — Beijing races to corner the market on copper foil and micro-drill bits as board complexity explodes",
+      "link": "https://www.tomshardware.com/tech-industry/manufacturing/chinas-ai-hardware-push-is-moving-beyond-gpus-to-the-pcbs-underneath-them-beijing-races-to-corner-the-market-on-copper-foil-and-micro-drill-bits-as-board-complexity-explodes",
+      "published": "Fri, 27 Nov 2026 17:00:00 +0000",
+      "source": "Tom's Hardware"
     },
     {
-      "title": "Not Nvidia. Not Micron. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Semiconductor Stock Through 2030, This Would Be It.",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOaTBJZmFiVkpRU3Y1MVlZZXVvamVQMWZsaXlOaEdmaWtLX29ndlEyc25HNG8ybFloV3Bhd0gzSGM0S1pWbnRoUmV5RVBpSWlFVkdzMW9GbnlFM1d3clVXX2dhckd6SC02RG9pMldmbXZpUjBKNlFEYkJmSWhhVjY0bVdJdnlsaE9tWnQ3S1pfTExKZHAwUmMzenJlakF6YlB2bFNYd2tueXVOUWU0MXcyU0NhdGk2VDlfdjJudW5lbDdDaDloYkZob21VTUtmNHlXMVFxMC1ZXzZObFF2UFNYbXhuYm1hOUIxV3A5MXU2X2V0WXYxYWFwR3I0MXZkRXBxQVE?oc=5",
-      "published": "Thu, 26 Nov 2026 22:54:44 GMT",
-      "source": "The Motley Fool"
-    },
-    {
-      "title": "S&P 500 Top Movers: Semiconductor and Tech Stocks Lead Today's Session",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbE9UUVhDOTJ6NElTMUl4WFE2UUxvMzh4c1gwakFEenVTRVg3X01td0Jwc29wcXlzbTNnRDZHOXdwTmN5dlE2VEtTWF9FUzhUU000VHh3VlpVNU1VZVVNZU16SHMyR2tjLTI5Tl9mbDA0a3NqbE1xVUtnOGlOTHRJSWtaQzd6ZVl1djdZQUFwY1pqUHlOSFpZa3dnbnBNOVprd2tYY2ROZlVxZGFEbXVZeDAzYlU0akwxelE?oc=5",
-      "published": "Fri, 27 Nov 2026 17:35:48 GMT",
-      "source": "ChartMill"
-    },
-    {
-      "title": "Micron Stock Is Counting on a Buyback Bounce. Why It’s No Slam Dunk.",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpZ3dObUpYUENEWWp5NG43UDdpMlI0ZVdPRUp5clkzTXg1UlhCYVFlem9wYzU2eEV2UENYSXRHZjhTb1kxRlI5MXpvRFJ0dTJ3eElCeU01OGJWRUFvdHM5LV9GZkJiWnlOYW9IMFIxRQ?oc=5",
-      "published": "Tue, 24 Nov 2026 18:12:00 GMT",
-      "source": "Barron's"
-    },
-    {
-      "title": "This Analyst Just Downgraded Micron Stock. Here's Why.",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQnp4S29nQ2x4SzF4QlNmQ1h3UDVSOXR5azJibEZzMGFzaUREcTE0N2duYVIwazJQTWJyTF9TOTBQYzRSaWhvRkJ0VlE5bDNSMW83WGtWUTg3RS1JRXlVa25leEJoR3AtM3dLaGduUjA1MHpEbjByQzU2VF9uQ1lYbWRRT25kcFhZR2FNVDBEdWNvSk85RXdjLVk5cG9YckJqUUNr?oc=5",
-      "published": "Tue, 24 Nov 2026 20:12:34 GMT",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "If You Invested $1000 In iShares PHLX SOX Semiconductor Sector Index Fund Stock 20 Years Ago, You Would H",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdnkya3k4YlljNTVfU0NTS1NfRlh3aDVYWGdNMWF6U096U0NWT3VNV0tRbzRPRFhVZVV3YUUyX2VoZEFSaURwMUNVcnZzejhHRk8wa1k5aEkyVG9DQ1JMeE1UZDFqYnNPNEUwWnNjMGJmdDkzRk5QbW5Vb09BekdJcjZmMWgwWi1SMjhIYzJVeXhRdXFyOGZ2MEY1NWZBVzBoVUdxTUNleWNnQmhkZVhSbkJaN25YZXZqOXVUaTVJTXFaSlhOWjRLRno4bk1oRF9YQllBcmpMMmtwMzF2N0E?oc=5",
-      "published": "Fri, 27 Nov 2026 21:15:13 GMT",
-      "source": "Benzinga"
-    },
-    {
-      "title": "Huawei’s Next Big AI Move: HBM Workaround",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80RDZKUWwzSllURDd5VE1jOE1iWkEzcEFuclRxeXJRSldWV0tEVGozaTRkeTNVWHhuR2pUYzRBTWhyTlo1YzhNWS0zMlZqc3VWZEdLQWxJN3VLUUJKWkJWcFRjc2ozNjNCSGdWOTVCVjY?oc=5",
-      "published": "Fri, 27 Nov 2026 08:57:41 GMT",
-      "source": "EE Times"
-    },
-    {
-      "title": "Stocks mount a huge comeback from morning lows. Plus, a closer look at Micron and Starbucks",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbHRVVFJIR3ZsSWZ0cE5QZHF0dWNoU284SzRNM1dheXVfQXJSVWdMZ2JucGlkRk5VR2V4dVFWV1Q0dGliZVdUZ0xTSDJlc3pRbndHaGhXdUhJMXAxaTNfYVpuTng0ckJUaVVYa2o4TEprU080eHVPbXpCMEV6TmUzNFhFaWVZc2FrcHNjUFJHVWZPS1pBcUk3RVBPTVlVbmZ1cXZweVk2Ull3d3BnSXFvQ2psSXVFMUVuWXhmZER3TFV1R1JHRURtYXA2YzExUVFtQjU4M19TTQ?oc=5",
-      "published": "Wed, 25 Nov 2026 19:28:06 GMT",
-      "source": "CNBC"
-    },
-    {
-      "title": "Trump heads to Arizona next week to speak at a semiconductor manufacturing plant",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWWMzOF91M2RYalJIWUZod3F0dWRLQWNIa1JocXBkS2ZpdzhoOXRvX3pkdTB4SkdLN2l4NjB2MDAyWWNoWm56Sl91VW1aenRUbm9rMlEwM1lrNlVkcVdmTi1xYkplM05QS1VscWpncUw1UmZUUUJJYXVWcU83RkU4eXMwdEtLNVNFQWpPRHpScnVaTTh0NTBzZnllWEhOcTctVThKZS00Zw?oc=5",
-      "published": "Thu, 26 Nov 2026 15:46:10 GMT",
-      "source": "NBC News"
-    },
-    {
-      "title": "Semiconductor Breakthrough Cracks a Longstanding Solar Energy Problem",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQU0pqcUFwVV9EYkl6dkd3WGI4aDh0aUpUVE9Yb2NfT0R1TXlRN3RDeFNHeWtRRTVmOWNRODF3SEpaOXE3S2NTdzhJNkZ1MVE1RXN0cFJVV3FzSHhnT0ZaY0dxWU8zcFphbjFScEg3QlZvQnJlbUJJQ1J4S1NhMzRlaDkzRU0xMGVXbzJDMy1aeHE3d2xzdnpMbmpmWQ?oc=5",
-      "published": "Thu, 26 Nov 2026 20:36:58 GMT",
-      "source": "SciTechDaily"
-    },
-    {
-      "title": "SanDisk Jumps 10% as Investors Return to Beaten-Down Memory Stocks; Micron and SK Hynix Rise 6% Despite TrendForce DRAM Warning",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaEhIR3hHNEc5VGl1QkFjZDdmejEwYlZ0cHZDbnlmYkhBSkFUY21xUHBhYnZyeE5mbG5HdWdiWVdXanNlUjlMYlpRanlKSjFNdEZOVGRSRUd4NngwdTZmb2s3VUY4VXRrYldaT1IzNFFWNGFrQWhYOHVVbjVGOFlDODJBVmliZ0tZVVFqRGpqU3JPVXRRQ2gtSGFDLXIyNW8?oc=5",
-      "published": "Fri, 27 Nov 2026 13:58:40 GMT",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Prediction: Micron Stock Will Be at This Price at the End of 2027",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdUVtN0RIaHBrd0gyeTZPdkVoZWJhM2gzeUNTSk9aaDJkSERfaGZpRzN1S3JETTBHRW80UlBjMmNIYTlhS1ZOTGlXOEtaSE1ISXNmVXVhdVdJY0xiVVJTVm8zMlYwVEVycmxuTV9EcWlnOUc4aTE1OXJVNUN4cGhrc2hZZEhYV3ViUmM3TU0wcmEta3JaSHA3OFd2RXBuWnozV3BwZGNJWE51NDA?oc=5",
-      "published": "Wed, 25 Nov 2026 12:08:02 GMT",
-      "source": "The Motley Fool"
-    },
-    {
-      "title": "DRAM shortage pushes electronics makers to set up 'war rooms' and buy as few as five chips at a time",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTW1pYXVuMi04WmdmSkwwbVNDbEpXbVkzY3VEUm1ma242S1hRYXdodXJNZnNiY0dRbGN4ajNSTWhZV1R5MWpScGJqWFBtNjg5WmpHLWlrWTdJTXBtUjZhWmJvMDN5Zld1THVKeGhsNktxS0dMYnF3Rl9mMW1CSDhKT2pSTWdlYldTelNHUEItbFRtbVlfRUhITERZUXdsSlVXQmdleGpEeWhGWVN2UUpZV1k1VC01ZzZKcnZiV2lFamUwbHg5QkFidkNzU0JTckZrNzlIYmZvNk54RjEzRjdXaQ?oc=5",
-      "published": "Fri, 27 Nov 2026 15:43:15 GMT",
-      "source": "TweakTown"
-    },
-    {
-      "title": "Micron Stocks Climb 4.29% as Chip Rebound Meets Tight 2027 Memory Supply",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcE5ROU5VcDNHYk9TWjV4WmYzdjZhN3hYTk9ySHRtckVESzV5enVhbXQxa2o3RDhNeGl1dEc0cXExTzNySU11VnhiS3FuaUxuVG9KSmtFQndmdVNhd011T0JiWjZpUlZ4N2J2X2FiOFZUYWNwbjJWLUEwVW9mSHdLWkNUa0VHZXZ2N1YzallkYkRSVjdoUnE3aFlXQVdpRzVvdWlEbVh3VlVJR3RGUktXSEhTX2NIMXcxbU4tdF8yMkZSYWk3WlJmMmVMYw?oc=5",
-      "published": "Fri, 27 Nov 2026 19:24:47 GMT",
-      "source": "TradingView"
-    },
-    {
-      "title": "Micron: The Selloff Creates A Compelling Value Opportunity(NASDAQ:MU)",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOUltdTEtcG0ydENZTDJnN0dWb3k2bndGR1FhLUU2d0F3THA2RWJzU3ZVUHJZZ3lBbmEtMDZ6ZW5JT0FLSlpMUmVJaUIxSkR4S2FBY3NVcmZIc1ZWVjl2bUJJLUhzUWxJV2g1dU5ORnFYM2ZXTjI2Y3lva09wSFo2U2Z6c0dES3lCY05IZ2dtWkhQOWlrdi10Rk5kd28wSVli?oc=5",
-      "published": "Fri, 27 Nov 2026 09:59:59 GMT",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Micron Stock Jumps 19%. Why the Rally Has Legs.",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0zVnhuVHFCalhhbUd5aXFSeHNMa2MxOUJJMDlQQWRHWnhNR3Q1U29OX3duQjVZYlhHY002QzhvUmJ4aWNpM1RpY2FiWjlGQ2J3X2VxZ21NNC1JVnczR3NsZi1OVkNlNmZQN2ZYX09KMDQ2bHlLZGJNY293YU5hdw?oc=5",
-      "published": "Mon, 23 Nov 2026 22:17:00 GMT",
-      "source": "Barron's"
-    },
-    {
-      "title": "How Micron Technology Stacks Up Against NVIDIA And Broadcom, And The Rest Of The Semiconductors & Semicon",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPMUhLM0RfOUlHNC04dmh6Skd4ekp0bjZhNkRBQVRiSkVFaWY1Y3F4VFl0elpKTkRSdUtwVVlmcmxZbU5RV3RJcXFqM1BYMDBCMkVCenNDTmpveWdqZzVHaldUTnhvZkliSkZSUWdidE5tZTZHazdGYlcxLVNROHZpT0RuQU5iY21iSDZ0cXp5UjctSmg3WnF3cmhRMTNXZktoNk9xZVprLTZLNGdSRFQxSDNSbWlmTnNZV1dRZmNhV09YbkhEakVxd0EyUC1GcVJJMU1UeHhUei1hYkJzbmE0WGN2R0ZJa1llLXZZa3ZmY1ZFUVJoVzZfTk1tSzN0UmM?oc=5",
-      "published": "Fri, 27 Nov 2026 14:30:35 GMT",
-      "source": "Benzinga"
-    },
-    {
-      "title": "Micron, SK Hynix, Samsung in focus as GF cuts DRAM prices for 2027 (MU:NASDAQ)",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOFpFQzdZdGE0UEZwRmw2NDVsVUtqaHplcEZuZW9xeHRibTB6SXNiOU1OU0ZBR254WE5ZQ040cVEtWlVUMnR2QnVkS0RxMlAteGJXQzlPZjg1eUhtbWtudUVCdk44cVhoMnh2OGNBaUMzRUhsR0UwbHc4dko4YTZ0WFAzOV9pVFBaSEJaLVFqNUVyeG9YNXUxYzZrUFlack1OQWtpTg?oc=5",
-      "published": "Fri, 27 Nov 2026 12:37:54 GMT",
-      "source": "Seeking Alpha"
-    },
-    {
-      "title": "Huawei Advances AI Semiconductor Trio Amid U.S. Sanctions",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTGw2ZEdLeHQzUzZiUnlXc1FWX19yS1ktNVR6bWRtcE1HUW5YVGdBNUh1RmpzNzd0T2RsakVBMXNUNlBoOE1pOFY3SW5vWFNsZ1pITUFtZ05ucldNRFY5TlJrTmxrQTFZVnh4c0VibnBVMVZOVTdMa1FYWmY5QWVqT3NBREYtTzlr?oc=5",
-      "published": "Fri, 27 Nov 2026 20:49:41 GMT",
-      "source": "조선일보"
-    },
-    {
-      "title": "What Is Going on With Taiwan Semiconductor Stock on Friday?",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSVBSWEZBNDJka1RkZl9uZTZWVWM0Mmgtb1plcFpvVzMwWmFrMFRhM2ZYQ1BqZndvTkxTZWhfNWtfV1lVSVlIVkN6bDNKam83LWtFUnVjZ2NUNkgxX0x0cTY5RWludlBXMUUtRXVwM1BGWG9WaXdaVVAyeE9LN3V6RmFPZExkNW5sem5ST3Q1SkZwYWFFdkFPdi1fSE1vSlVubGl0NFpucjlMZXFYTjRpbVhHbFgwZzg2NU5v?oc=5",
-      "published": "Fri, 27 Nov 2026 13:01:29 GMT",
-      "source": "Benzinga"
+      "title": "Grab a new Secretlab gaming chair or desk to upgrade your setup in its Black Friday sale with up to $537 off",
+      "link": "https://www.tomshardware.com/peripherals/gaming-chairs/grab-a-new-secretlab-gaming-chair-or-desk-to-upgrade-your-setup-in-its-black-friday-sale-with-up-to-usd537-off-individual-discounts-and-big-bundle-deals-mean-you-can-score-huge-savings-on-top-models-including-the-titan-evo-and-magnus-pro",
+      "published": "Fri, 27 Nov 2026 16:02:59 +0000",
+      "source": "Tom's Hardware"
     }
   ],
   "manual": {
@@ -6184,7 +6112,8 @@
     ]
   },
   "errors": [
-    "news:Google News — HTTP Error 429: Too Many Requests"
+    "news:Google News — HTTP Error 503: Service Unavailable",
+    "news:Google News — HTTP Error 503: Service Unavailable"
   ],
   "notes": {
     "manual_fields": [
