@@ -1,20 +1,16 @@
 {
-  "generated_at": "2026-11-30T11:22:14+09:00",
-  "generated_at_utc": "2026-11-30T02:22:14+00:00",
+  "generated_at": "2026-12-01T18:40:52+09:00",
+  "generated_at_utc": "2026-12-01T09:40:52+00:00",
   "prices": {
     "005930.KS": {
       "label": "삼성전자",
       "unit": "KRW",
-      "close": 184600.0,
-      "prev_close": 179100.0,
-      "chg_pct": 3.07,
-      "date": "2026-11-30",
+      "close": 193200.0,
+      "prev_close": 191700.0,
+      "chg_pct": 0.78,
+      "date": "2026-12-01",
       "source": "Yahoo",
       "history": [
-        {
-          "d": "2025-11-07",
-          "c": 97900.0
-        },
         {
           "d": "2025-11-10",
           "c": 100600.0
@@ -1049,23 +1045,23 @@
         },
         {
           "d": "2026-11-30",
-          "c": 184600.0
+          "c": 191700.0
+        },
+        {
+          "d": "2026-12-01",
+          "c": 193200.0
         }
       ]
     },
     "000660.KS": {
       "label": "SK하이닉스",
       "unit": "KRW",
-      "close": 1181000.0,
-      "prev_close": 1110000.0,
-      "chg_pct": 6.4,
-      "date": "2026-11-30",
+      "close": 1260000.0,
+      "prev_close": 1237000.0,
+      "chg_pct": 1.86,
+      "date": "2026-12-01",
       "source": "Yahoo",
       "history": [
-        {
-          "d": "2025-11-07",
-          "c": 580000.0
-        },
         {
           "d": "2025-11-10",
           "c": 606000.0
@@ -2100,23 +2096,23 @@
         },
         {
           "d": "2026-11-30",
-          "c": 1181000.0
+          "c": 1237000.0
+        },
+        {
+          "d": "2026-12-01",
+          "c": 1260000.0
         }
       ]
     },
     "MU": {
       "label": "마이크론",
       "unit": "USD",
-      "close": 646.95,
-      "prev_close": 601.25,
-      "chg_pct": 7.6,
-      "date": "2026-11-27",
+      "close": 690.46,
+      "prev_close": 646.95,
+      "chg_pct": 6.73,
+      "date": "2026-11-30",
       "source": "Yahoo",
       "history": [
-        {
-          "d": "2025-11-14",
-          "c": 246.83
-        },
         {
           "d": "2025-11-17",
           "c": 241.95
@@ -3152,22 +3148,22 @@
         {
           "d": "2026-11-27",
           "c": 646.95
+        },
+        {
+          "d": "2026-11-30",
+          "c": 690.46
         }
       ]
     },
     "SOXX": {
       "label": "SOXX",
       "unit": "USD",
-      "close": 134.07,
-      "prev_close": 127.98,
-      "chg_pct": 4.76,
-      "date": "2026-11-27",
+      "close": 137.91,
+      "prev_close": 134.07,
+      "chg_pct": 2.86,
+      "date": "2026-11-30",
       "source": "Yahoo",
       "history": [
-        {
-          "d": "2025-11-14",
-          "c": 96.17
-        },
         {
           "d": "2025-11-17",
           "c": 94.52
@@ -4203,6 +4199,10 @@
         {
           "d": "2026-11-27",
           "c": 134.07
+        },
+        {
+          "d": "2026-11-30",
+          "c": 137.91
         }
       ]
     }
@@ -4661,244 +4661,244 @@
   },
   "news": [
     {
-      "title": "李대통령, 美 반도체 과잉생산론에 \"모르고 한 소리 아닐 것\"",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByOHE0TlZxVnZuQm5EejQwa2gtYVpINXJiMEJvR3J5dG9IckVvQ084UUJIWmlPN1ByZXQyMU5qUWYtZ3NvbTJwc0twcVRtT09EUms3bnZJRDFlVmNBbHBnSFFZa3RPR0UwWFNUREk5YVk?oc=5",
-      "published": "Sun, 29 Nov 2026 09:33:50 GMT",
+      "title": "\"반도체 호조, 내년 상반기까지 지속\"…12월 무역액 2천억달러 돌파 기대",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91dXhER0ZRb193TDJMaVZLTF9rbEx5RGZsejJQdkljbU0xU0JnTWpkZXc4cms1VkM0VGJwckxaaENRVzVXb2Q1N1ZzekY5SDBPRHg4b25XbzZ5Y28zS3UxbkZ6ZUFFaEt3SG45ZEg4WnE?oc=5",
+      "published": "Tue, 01 Dec 2026 04:22:00 GMT",
       "source": "연합인포맥스"
     },
     {
-      "title": "\"미국 수출 통제 강화에 반도체 펀더멘털 흔들려\"",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYi1lNEpvOVRvdl9HS3pseG1TQ1VzQzhqbTd5UWNYZEJLOGNwbmIyTkd4YzVGWkpZdS1rQmFHN25KRWdTNXZhOTAzbEcwUDV6a2JnZnU3bVRsd0Ewc25GRVJzajNESUtMdFVBb1RFTHh6czFoZ0xKUnJHWVlRMW5DbW54amcwNU9jc0xr?oc=5",
-      "published": "Sun, 29 Nov 2026 22:54:00 GMT",
-      "source": "조선일보"
-    },
-    {
-      "title": "마이크론, '서울 근무' 내걸고 HBM 인재 채용…삼성·SK 정조준",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1VSUxUUFg5aGdvbFpqa2dWTzRuLTBPNFpYUV9fOGlNc2tLSHVRc1FpX0JRaGVhaGJRREpJNEZUR1JocUZ3TlJrdHhSX3R5UQ?oc=5",
-      "published": "Mon, 30 Nov 2026 00:57:43 GMT",
-      "source": "전자신문"
-    },
-    {
-      "title": "화웨이 HBM, CXMT D램 … 속도내는 '차이나칩' 기술 자립에 위협받는 K반도체",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WYWFoakpSNWJBeVVzemxKM0FnTHVQT0NIaGptUU1raU5EV29zN011ZFNIc3NTYWtmMmFyVTBLdDdOSDlSeWt3SGJKajFZNXdFajFObmhuR3kzY21uclA4cDRSZ0V5SXZiWnRfTWRFVG1oSnpvd1JYYjNjY9IBgAFBVV95cUxNUC0yaGIzdkx5UzJueXJEQVJxOXpjTWdDVERzZ0pTalJQbS0xYjJPYWVxRk55eGJPbWdWR0g2UmZ0dmdDSXBUQ3RLWk95UnR3TENPN09xMDFfY29iNDRaSllrYnhlQ3E4NmNyRlhoempnMXpuTGo1aWFyRnVsUkxKVQ?oc=5",
-      "published": "Mon, 30 Nov 2026 01:10:00 GMT",
-      "source": "뉴데일리 경제"
-    },
-    {
-      "title": "마이크론 이익 전망 -0.41%…\"AI 밸류체인 첫 균열\"",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ORGc1Q0s2OGFHTmZkVnZWTHFRazdkVVNRdnpNaW5vSk9abEt1RW5OelpfMDZSZDFYUktRZ1NRMDZpN0l4NFZJN0c0aFVJZWVQaXUxV0dWT0U5Zw?oc=5",
-      "published": "Mon, 30 Nov 2026 02:01:33 GMT",
-      "source": "한국경제"
-    },
-    {
-      "title": "[반도체 정점론] 꺾이는 범용 메모리, 커지는 HBM…K-반도체에 켜진 ‘피크아웃’ 경고등",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1vUUg1S0xxMDdLbVY1ZXZKbUM1RFhRMlFvZXJHMDhILUVfVFNZUEZnS0RMRmNsWFcwQWpqS2YtS0xMV2JFQ05VVU9DbHdqejdDNG1GQlhlaFItRjcyWnprZG1SRi10QlNVRFhRcmNHQXZCS21I?oc=5",
-      "published": "Sun, 29 Nov 2026 20:00:16 GMT",
-      "source": "대한경제"
-    },
-    {
-      "title": "반도체 관세 리스크 재부상…삼성·SK 내년 셈법 '안갯속'",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rN0RxZmowZkRfTzhIVG5MR2VDTmVtdXNRVlljRGs5VmRPY1c4MERJV01qWWdPaUZvV3pTdFpFSWh5bW90UnN5aGFsWWZZWGVvTk1RNGZqWmx3X0HSAWBBVV95cUxQRmFOanJvWFo2UnljZHVib3BrV1VQWHplVVNKLXEyODFHOE0wWXd1OFdFU1JQQm5Yd2tvbUZNcHVCUkNqWWIxRTV6NlE5R2VwcllvZ3NxVDRVY0tobU9JOUg?oc=5",
-      "published": "Sat, 28 Nov 2026 20:31:20 GMT",
-      "source": "연합뉴스"
-    },
-    {
-      "title": "[초점] HBM 전쟁 다음은 기술·인재·공급망…반도체 패권전쟁 격화",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yWnVIa0FxVmdMS2VUQXdIX0d6U3I1OWV1R1FmNmhEakdib284Zks1VEJaWl90aDRUcXZ0Q0YtV0RCQ0dwZDVhQzYzek92VUUzRm9VVE43T2JiUTJ6WVZvbUkwX0hKSk1mY080VA?oc=5",
-      "published": "Mon, 30 Nov 2026 00:59:07 GMT",
-      "source": "뉴시안"
-    },
-    {
-      "title": "KB證 \"메모리 공급과잉은 가정일 뿐…고객사는 장기 공급부족 대비\"",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RZGdHXzZyZUw0REJ3bTA4SFl4Q0pEeVU3RTF6QTBaSTBFamFtRVFMb3c4WEJjZ0NibG91WFJhdUVhc1kzWFozSFd5cHF0V1dlemFUeUlzZXB4S0NnbnhpZ2tPWWp3dzVnSDZhQ3JFdG5IZw?oc=5",
-      "published": "Mon, 30 Nov 2026 00:59:41 GMT",
-      "source": "KB Think"
-    },
-    {
-      "title": "가스안전公, 반도체 생산시설 현장점검 실시",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lemNLNEFQMGxLV2VFSnRpbWxFTlRIUVBTeUJMYXdtcnZMb0N3VkltbEJYeXUwWGk0VklCRFYwNmxpNTR3azFaYUk2eWptUzB2UTQtbVp5Tkc4SERGbC1IS1B2Y3RBLWJH?oc=5",
-      "published": "Mon, 30 Nov 2026 00:40:14 GMT",
-      "source": "온라인가스저널"
-    },
-    {
-      "title": "지난달 생산·소비·투자 ‘트리플 감소’…반도체·자동차 기저효과",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sQTU4SmVSckhsc1h5RXUwMzZlNXE0MVVhTi1uMm9rNVhZMnhBekgwSkNNcS0tQ0RhdVhMQnhOQ0pCZ0hhLW5NNDRmU2FyclYxZmpvUkVfV0VFT3E5eE5TNmdiYWpqZ3RGZkVCd3hxYmpndw?oc=5",
-      "published": "Mon, 30 Nov 2026 00:03:00 GMT",
+      "title": "김민석 “반도체 초과세수에 국민 기여 있다”…K-보너스 비판에 반박",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxT004c3BISjZXNWVMTkhBa3ZKVGR4Ym5HLTQ4MHhqcU9Rdk0zdUlqVDJJMTNQOFNUbk1IanhnTF8xbTIwbHdic3ZjbW45OU1GLUMtaE5UZ19yei1MUU03WDBDeXUxSHNiZ1VOLXh6bUhkR1pN?oc=5",
+      "published": "Tue, 01 Dec 2026 07:42:00 GMT",
       "source": "한겨레"
     },
     {
-      "title": "'반도체 벨트'도 아닌데...집값 무섭게 뛰는 군포, 이유 보니 - 머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xRDZ3RnRJckZqMUFtVFNwZW9UYXc0QUJJUkRyM2dJOGdfTzM2RDkyMjNBTGVDYWZQTzlLNFdWaFA1ZndUSGRBVlppMTlSR1NIeFZxZWI3dF9yWmV3a2wxbVFxQjVkQW9FQ1HSAW9BVV95cUxNc1gtUUJmOTBkNV9VZTdFeDNPa3c2UjZhcUlRUmI2QV9sc0JPaGV0QmJMdzNhQVBQblhnQnNDMGhjVlRLbWRDN0l1a0dOd1dLS19HbFVnYnBJdHNoWExSUlJkQURSb3FKdVRQN3FFTVU?oc=5",
-      "published": "Sun, 29 Nov 2026 18:39:00 GMT",
-      "source": "머니투데이"
+      "title": "마이크론, 경영진 평가에 데이터센터 D램 비중 반영",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1INVF5RGpTdnZueUU3Z1F0SnlIR1VBX0ctS0VEemx0dnRVbHJ4LUNUNmEyQ1YxTDZ5VEpKb2h0RktJLXcwVElRY3g5Nklhd3ZiRkNFeDlUdzdlektac3R4VUJDWUFjODcz?oc=5",
+      "published": "Tue, 01 Dec 2026 07:48:28 GMT",
+      "source": "아이티데일리"
     },
     {
-      "title": "[AP시스템 반도체 성장] 中 장비사업, 판매 거점서 현지 개발로",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE84bDhWWHVHeUVzaGZnaVNvNE1WZDViZUtMbHFjcVp1SFY4MGNQMkxkUDFvWDh6bVZLOW1lS2NlODlTTVBzYW9rQkVDWVZWXzA?oc=5",
-      "published": "Mon, 30 Nov 2026 00:53:44 GMT",
-      "source": "딜사이트"
+      "title": "낸드값 23개월 만에 하락, D램은 오름폭 둔화… 메모리 정점론 두고 갑론을박",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQXdLcm5qV2FuRnZsdVZjUUdPQmxTODh6Um02R1ZGX0Y5akJKLXNRSU5CVGc5NHg0NGRZYi0tUHREdHNNaTVfeHl1QWt1T2JRcFdvVG5XcHMyUGpNakdrVzJFeTJEVlFSRHVKbXRwaTl5UXQ2SHBjSTItYWNOekM0NkZiUQ?oc=5",
+      "published": "Tue, 01 Dec 2026 06:37:00 GMT",
+      "source": "조선일보"
     },
     {
-      "title": "중국에 AI 반도체 더 팔자는 젠슨 황…미 공화당 강경파는 수출 반대",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Yc2w1cTJ1TFhod25tTzJ5alN2NnlZenpnaGVwQllITEdTTkJ0QWZnMDMwWXBET0lENlpUX1EySWZJbFNIVkFuc0x6bjZybjQ1N1JjM3NYZ2YtbHhFMlpjMnNyRFdHMnE5R2dTYmVtMA?oc=5",
-      "published": "Mon, 30 Nov 2026 01:27:12 GMT",
-      "source": "진일보 | 전남일보"
+      "title": "AI 반도체 수요, GPU 넘어 CPU로…삼성 파운드리 ‘고객 다변화’ 기회",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LNXFPMUd0SE9ncmdYVk80QzBpTDJoUVZBTU1QclZtZTZGcE0zeGh3bHU1NTVMVW9qSl9hendrNWxhcTJnLUZjY3FNcUlibmNkSXhqSzNmWGRjeFp3ZmE2NUNTRGU?oc=5",
+      "published": "Tue, 01 Dec 2026 05:12:45 GMT",
+      "source": "매일일보"
     },
     {
-      "title": "“반도체 소부장 내년은 걱정없다”…2028년에도 증설 이어질까 [오늘 나온 보고서]",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE55di1ia2JPR2pYUU85dl9UaWtiYkVGblZFOXdxa1RMY1Q2X0lQbUFWaGdPTEtWZEZYck9QMi1GVWZWOHpocTFURllxT244UnBBalE?oc=5",
-      "published": "Mon, 30 Nov 2026 00:04:51 GMT",
-      "source": "매일경제"
+      "title": "[실적+] 아이에스티이, 삼성·하닉 HBM 라인 다 잡았다…반도체 매출비 90% 상회",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50cjJKMGdWTUk1Y1JBLXlpdmdwZUFVZi1KRHViU0Rmd3VYV2NoaUZHMGJLenprRTVfSzFfS01KbWMyTkxFZEdxWGdiOWZMa1I3VXBMS3ZJbExFcGpITEpxNDc2c3JLUlpT?oc=5",
+      "published": "Tue, 01 Dec 2026 08:46:23 GMT",
+      "source": "녹색경제신문"
     },
     {
-      "title": "마이크론·SK하이닉스, AI 메모리 경쟁 가속…기업가치 차이 주목",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kbm1EbHZrU2s4Qk80X3JLYTFNQjVneXF5MnJNSUVGLWRfUVNHLWhaVG9UQjVlYmxTME1WOWtYc3dqVEtSSWVjTTRzdWROSFlDM0YyaEJnVHhCazJuc0dzMjBfVHZLZw?oc=5",
-      "published": "Sun, 29 Nov 2026 22:04:54 GMT",
-      "source": "제민일보"
-    },
-    {
-      "title": "AI 피난처 된 월마트·코스트코, 과열 국면…스페이스X·마이크론은 저평가",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50M1k1WDVUcGlpQUdiYzdKSnFzc1NnR20tMnRRZ2xQMFI1SVozY25SSGZ6V19yaUN4S0RqOFhYSWo5RlM4amFSa3FKWVdPVzdJcnN3ZGQzbVZDLXE1OUxhOUFjbWxBYnFSTGpYREV2ZFbSAXRBVV95cUxQb2ZnZnZMMGNEWVNWTkRnZFp4MWRmYjlmUVBvUGxuTmE2cHI3QkpKdXk1N0pZeXRYaWlsVmdyTVBYLUgtcFYwWEZIRC02NUZfZkJWOEVlbndmZDBtTVpiTzkxLVlad202eFFXbVJZckRzRWx6bQ?oc=5",
-      "published": "Mon, 30 Nov 2026 00:47:13 GMT",
+      "title": "한은 경기본부도 \"반도체 파급 '아직'\"…가격 주도 호황에 시차",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfcUhjMzlKdTZ0c21meDBGazNRb0NSQmdmWjlheW96OXZjQUxLenh5bFZKVkd3MDZ4Vkczdmg5TV9lU1ItMUZrMGZpelBKcWRFX0Z6Q1BnVjJGcnpNZWV2SVdvdkN5dWdXcC1kSUNpUUc?oc=5",
+      "published": "Tue, 01 Dec 2026 06:29:15 GMT",
       "source": "연합인포맥스"
     },
     {
-      "title": "日스미토모화학, 韓에 개발센터…\"삼성·SK 반도체 증산 부응\"",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rTnBLbjhVUldBd3R0ZENvZWZfZ1FNakhDaGgwTXRONHExakFzempvRXItQkFuYjFIdE5Jb1preF9hcmZteFFYV1dpaE1FQVE1UF9qejhPUEYyenPSAWBBVV95cUxPR1BWY0tsdDM4eWhkdTdYSWhzcnFPem52aXpDSjJCMERzbDVTcHIxOWVIV08tQ0lsejl5RHhWaVJzdWx4Q1hub2otUDdMRGYyRG5abVVoaUpvWjlyUDZva2c?oc=5",
-      "published": "Mon, 30 Nov 2026 00:19:11 GMT",
-      "source": "연합뉴스"
-    },
-    {
-      "title": "반도체 ETF 20%대 하락…소부장도 21% 빠져",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8xSWUzYnJkamhUSXBkc25XUWZDWUZTWjVSWTdaeHJ1Vnk3Vmk0dVA3VFJQRkplUlR2d01CUFRjUVJfWXZPY0dVeHg1OHc?oc=5",
-      "published": "Sun, 29 Nov 2026 21:22:57 GMT",
-      "source": "전자신문"
-    },
-    {
-      "title": "반도체·로봇 선별 매수…초고수들, SK하이닉스·삼현 쓸어담아",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CMlNmanAwNWRfZS1GY3FiV25FTFYzVFVwTGxVUzByajJzcG1lSEJPc1pKQWQ5SVJpM3dURlBSbnBXdFdhM0pYNGtHdmZxZFM4S2Q3bG5xdlhZdw?oc=5",
-      "published": "Mon, 30 Nov 2026 02:01:35 GMT",
-      "source": "한국경제"
-    },
-    {
-      "title": "[속보]'생산·소비·투자' 트리플 감소…반도체 생산도 7.4% 줄었다",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoUDZKMFZVWDdNZHkyUlZlT3MwRUJkZ0lSV3lpd3VhMUFLOVRCTk8ySTFOaV9kSTc1VjBOVTN1ZHVEc1YwWGhMNWJmS2R4bFgwT2s2ZHNRcWpRMWM3cTVHYg?oc=5",
-      "published": "Sun, 29 Nov 2026 23:25:15 GMT",
-      "source": "KBC광주방송"
-    },
-    {
-      "title": "개혁신당, 경기남부 공략 본격화 … 당 핵심 인사들, 반도체 벨트 집결",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5jejJTaTJwdlJhZWpIUDEzVDd3ekplLW5OdHBSdDFkcldDRzBUckVYc0dEbXh1WVRXREF2UTRaRDUtVHpYaS0zTVdMelZrYVU1UXNCbXNvUDhXTWhaZ0hOdS1sRHNjR1EyaWtvZ1c5Vlk2N0dnaUtoWlhvc9IBgAFBVV95cUxNajc3MEd6a19SZ3A3Z1lqRTJiTHRxLUotMjVkNXloTU5KbUxVODNZdl9jUEtLMHNnYXg4YVN5WDZ0enJheXZ3d2VSM0tjLVFJeFdjS2U1MDRlYkZ2SG5hajlIRVVab2h3RWp1U2VTOTlkZUxWYlNFRk1UMlFDdGdiZA?oc=5",
-      "published": "Mon, 30 Nov 2026 00:52:00 GMT",
-      "source": "뉴데일리"
-    },
-    {
-      "title": "'반도체·자동차 주춤'…10월 생산 1년 만에 최대 폭 감소(종합)",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Qbk4wN29FbV9WVW55VzUtWGxPR1RkZThCYUJLNER1MVVUVnNUS3dXdldIT1kyTzdHOV93WlJmSTEzZlFZclZGT2pDMzJmVFMyRFE?oc=5",
-      "published": "Sun, 29 Nov 2026 23:35:55 GMT",
-      "source": "매일경제 마켓"
-    },
-    {
-      "title": "`반도체·자동차 주춤`…10월 생산 1년 만에 최대 폭 감소",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeXctNm9TWGVLcGcxS01tZ2wxVWsta0t6dktGdDZqMlJSUWtielZGWHVHYlo1YzBPQmxTNXk5dWdBcTRCbHVoRmNmOFNWM3VzNXo4ZjBicThxQ0d0U2o5cE5nQmJ3eGc0c1JaT1NwdVQ5aG0xdjVJRDVqR0c1RlhIeDZ2WFdIZktE?oc=5",
-      "published": "Mon, 30 Nov 2026 01:57:00 GMT",
-      "source": "서울특별시 미디어재단 TBS"
-    },
-    {
-      "title": "반도체·자동차 꺾이자 생산 1년 만에 최대 감소…소비·투자까지 ‘트리플 감소’",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RVE5iMlJXOTlOZ3NIQnpaRGltZmtJS0JsbDdmTEhlYTRvTDFoVTMzVmgybDZLa3l6enNRbUZIbFFvbm5lRnNmc05nNGR0U01HSU03ekNR?oc=5",
-      "published": "Mon, 30 Nov 2026 02:02:20 GMT",
-      "source": "중앙일보"
-    },
-    {
-      "title": "에이직랜드, AI 반도체 영토 넓힌다…항공우주·피지컬 AI 시장 공략",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpaWlZVnNSRGJqR0ZwQ045bnprdFpEVzNjVXFJczk4Z1RydDVYNjFmUWVYbFJneE9wc2V4R3pSNDFoZ2tmLVpiTzZDdGNkRTFxb1Y5SW5vY280OGUtS09UZXNKbGNQZnZmQW5wTnFIblM?oc=5",
-      "published": "Mon, 30 Nov 2026 00:00:30 GMT",
-      "source": "리드경제"
-    },
-    {
-      "title": "\"없어서 못 판다더니 웬일\"…반도체 시장에 심상찮은 신호",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhZ085a2U0Ui01czVPZHZFd2RtUEotSU9jdHlMaVBpVWllS1d3VGdEOEdvLV9WNmxZTkhhSHlrUnJweFZvenI0Zkhud2xEWnVvRTY2SF9wOTgtUQ?oc=5",
-      "published": "Fri, 27 Nov 2026 08:47:07 GMT",
-      "source": "한국경제"
-    },
-    {
-      "title": "두 달 만에 ‘트리플 감소’… 메모리 반도체 등 생산 줄어",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JdG9odEgzb3MzMm9hR01iMG1JQ3BmbkdMcHNUX3ItTDFsZkIycHhQYVlMSEFZOVpSYXNIODZObWJMTHduMnoxWDNfQ25uZmtudV8taFZfdFA2aURCY3NKeGtkc1dDM1ZqZ1E?oc=5",
-      "published": "Mon, 30 Nov 2026 00:17:05 GMT",
-      "source": "천지일보"
-    },
-    {
-      "title": "HBM 다음은 차세대 메모리…SK하이닉스, AI 주도권 겨냥 조직개편 촉각",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9saENlTjRyTDZzVVFXSVg1UHFCV2I1enpzV1dCS1E2a2xQR1k1TTFCT016bWVLQ1NOUW1hZ2tla2hOQWtXa2pIN0tCSm1Yd1h0YTloMGFKYWZ2by10TjRMa0d4Wk56VGZENkVVZQ?oc=5",
-      "published": "Sun, 29 Nov 2026 21:43:31 GMT",
-      "source": "뉴시안"
-    },
-    {
-      "title": "삼성전자, 조직개편으로 반도체 사업 강화하고 미래 사업 힘준다",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jU0s5eHVXQnhYYVlOdmpULTNfLU85VUxIM21TOGJVMGxzME56WktBSnl4RHVWaXlrTko4V3dhUG4xTXA0cFBsY3V3MFJaQUxyV2RjNHBEOUNzZEJtd0tNd0VWeF9CdTU3a0NNQw?oc=5",
-      "published": "Sun, 29 Nov 2026 21:30:00 GMT",
-      "source": "굿모닝경제"
-    },
-    {
-      "title": "[개장시황] 코스피 5050선 넘겼다...반도체·증권·보험주 동반 강세",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aRFhfY0R1T1dfcmM4VDY3N184MnFvd1hJVTJqbHN2bF9pNG8tWXpWcUxUc1hEVFBUN0pDSlFVZ0tKNVU1a19UN0JNc1gzSU9Za2NzelJJRG5qQQ?oc=5",
-      "published": "Mon, 30 Nov 2026 00:19:50 GMT",
-      "source": "한국경제"
-    },
-    {
-      "title": "“반도체 클린룸 먼지 제로”… 산업용 공청기 원톱",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ObTV2SDUxTWdDeklreEstNlJsanBnMF9wcTI1N1J3Vkw4S3JuOEdOUTlCWjRlM2ltR1pxdTl2OFVEdjlKbzRvYzJGc3prR194?oc=5",
-      "published": "Mon, 30 Nov 2026 00:24:24 GMT",
-      "source": "문화일보"
-    },
-    {
-      "title": "반도체·車 생산 주춤…10월 생산·소비·투자 두 달 만에 '트리플 감소'(종합2보)",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03VlpxYWc1RXkyMEN1bGM0VDBGeXg0TFgtNG0zNUM3bXBTb3lTSzEzVXdMTHY5d29HbDY1OXNOdGNoVG80eVRvV0VoQmJwRnZJVzhucw?oc=5",
-      "published": "Mon, 30 Nov 2026 01:10:11 GMT",
-      "source": "뉴스1"
-    },
-    {
-      "title": "\"반도체 물 지도 바뀐다\"…후공정까지 물먹는 하마, 기업 자구책도 임계점",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5WNEhSRVhaOVQ2UTZUMUxxbWFJNmxza0VlTmdkN2NyV0JqUG1na1NzRkRBQ1I0QjQ4QjdOOU1CcVhiUFpEWjMzTWZRdTFrd2tsTGNOUkJ5TUdWVnJQTXdVbw?oc=5",
-      "published": "Sun, 29 Nov 2026 21:00:00 GMT",
-      "source": "아시아경제"
-    },
-    {
-      "title": "[중국 특징주] 中 반도체 테스트 소켓 제조사 'FT디바이스', IPO로 3622억 조달 전망",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xQTlKOWprZ0xiVXpuVTVwTFY2cXVzZm5kc1QxMngzcjBkQnF4TEcxTWt3TDdJbHRidnFreWM1WlFIM1pKUTFDOXFpa0Q1N1lmSXdWSTFRMnFrV3RC?oc=5",
-      "published": "Mon, 30 Nov 2026 00:06:00 GMT",
+      "title": "SK하이닉스, 美 오하이오 D램 공장 연내 착공설 부인",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tb1o0REh5VTZHZ3ZwMlFESEFmdnNhd0xud05PajNya2MzMWlwRHJDYUl6d3I0ZnJhdlZ3NDFTY0hNN3NUdHRoMVpRWS1vYURNRjY5OG1qS2R2dU1O?oc=5",
+      "published": "Tue, 01 Dec 2026 08:18:00 GMT",
       "source": "뉴스핌"
     },
     {
-      "title": "삼성전자 출신 임원도 경고…韓 반도체 웃고 있을 때 아니다 [강경주의 테크X]",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsMk83VnZkU0FTUW93T2kwWU93WlFlTzc3NUJrcW5STU1GOEY0WWw1R1k0V1c0TXR4TWpSaFRULUpqd2tBR2ttRWtTMklRR2YtQTdTRG5TSFN5dw?oc=5",
-      "published": "Sat, 28 Nov 2026 00:30:06 GMT",
+      "title": "[오후시황]반도체 수출 사상 최대…SK하이닉스 3.96%↑, 미래에셋생명 상한가",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85NEp3c2NBSU9MQnozbHJ0Ql81cTZWY1YwaWFSSklNRE9CMkZTMHo2aDVLTk1ONEM2TkluREhOVk54MXNrN2lNS0sybHhTdklHa1pSeU5aa09lZw?oc=5",
+      "published": "Tue, 01 Dec 2026 05:34:26 GMT",
       "source": "한국경제"
     },
     {
-      "title": "李대통령 \"호남 반도체 팹 유치에 정치적 운명 걸 것…수도권 전력·용수 우려\"",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BMDRydkNnNmNGdTc1RkhLendyVDU1UWE5YnIwMkJRd1dwT25tN2RqNW1Xa2xhOW1YWHVVYUJ3cWRmdUtWbV9LdUk0M0ZreUx1UzEzNW5JeGhlNzM4cXc2WlFZa094MVB4RlRPZ3NUdDM?oc=5",
-      "published": "Sun, 29 Nov 2026 09:26:31 GMT",
+      "title": "대기업도 ‘K자형 성장’…반도체·조선 등 24개사에 과실 집중",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaMXdja2MzOElaMDlVODk4dDhJQnBTOTlYOTFHYnFzckxCbFkyekJidjVQTUVta3hZS0hCc2ZIWXo0WG1ubmdrV3pnd0tSdEVUWFhfUE1veE5JV0dkMDBUaGc5TDdNeU9FNUE?oc=5",
+      "published": "Tue, 01 Dec 2026 06:29:00 GMT",
+      "source": "한겨레"
+    },
+    {
+      "title": "\"엔비디아 사태에 美 대중국 반도체 규제 강화…AI 연산능력까지 통제\"",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93TzhKVWVUTnBRRWVlbHV0bzlEbXJXRVpnOVNUcEZja1I0aUluTXo1MTA2bURlQWdNZ0JKVnhNSVVUM2NXSkhKY3k3cUlpVE5LMGpyUWctckZ5SEg1Ti1aSm14cDZKWVNyRzVLWklvQ3c?oc=5",
+      "published": "Tue, 01 Dec 2026 06:52:48 GMT",
       "source": "연합인포맥스"
     },
     {
-      "title": "따라잡히기 전에 다음 시장 잡아라…韓 메모리의 선점 전략[C쇼크, 벼랑 끝 K산업｜반도체]⑧",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xYVZlejBkY1VPRGQ5TGcwZEE5TElFTkQ3RlBnMTdaTEwwZENUX3Bkc3ZlWHR0WXhDcnJzLW1ac1Zwck94SnhGR1dYUnJ1RGNrR1NHNGNxa0F6NlRtcXJGTQ?oc=5",
-      "published": "Sun, 29 Nov 2026 23:11:00 GMT",
-      "source": "아시아경제"
+      "title": "아마존 AI칩 외판에 HBM 새 판…삼성·SK하이닉스 공급권 재격돌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlVEhLcGlUNmxjODRTc0RONUpNcUN4d21oTmNkNzNobWxUbXJQeDE4ZlBvak5rZnRTNXBaY1lfbmNnLVdYS2FWVHVuZ2JfRHhXOG1lOWROTktCUzNz?oc=5",
+      "published": "Tue, 01 Dec 2026 05:36:00 GMT",
+      "source": "뉴스핌"
     },
     {
-      "title": "[오늘의 증권가 콜] \"실적보다 밸류에이션이 문제\"…증권가, 반도체 소재·부품 목표주가 일제히 낮춰",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53Yll3RVhzYm5fVWlSOTdudXAyVVpnMXFaNzAxbmRKYVRnNkFraDJMb0xweGVId1RDRGZ3bS1qdi04YUplNzRWU2dWTFMxYmNJV1JfQktqdVBTQQ?oc=5",
-      "published": "Mon, 30 Nov 2026 00:45:00 GMT",
+      "title": "SK하이닉스 \"美오하이오 D램 팹 연내 착공 추진 사실아냐\"",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOb2dBbUhuRHFyR2tfYmZtRDMwQ1QtYlgzRnExajQ5cWFLaVJOcmtUeFJ5NTdGOXF3eHdVZXhUTXNmWTdFcTBFMUJPcTRFZC1HUlpjOVhWbHY4aEQ2UmZGWnllMTZwcU10ZUt4aFFFVVQ?oc=5",
+      "published": "Tue, 01 Dec 2026 07:52:20 GMT",
+      "source": "연합인포맥스"
+    },
+    {
+      "title": "한미반도체, HBM 하이브리드 본더 전용공장 투자 446억원으로 확대",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqUm10RHJlRjcxZ0NaazZXclJPSy1Eb3hIQUw3a2ZOcS1Oa2VvRnhsRHNxQm9YODVEUTdmTVhHU1cyRjI4c05RZkNyX0xZdS1JbV9UTnoyUnlud0VBRnlBaFp5MmY4RTFzNFE4b3ZTaXY?oc=5",
+      "published": "Mon, 30 Nov 2026 04:36:35 GMT",
+      "source": "연합인포맥스"
+    },
+    {
+      "title": "[도쿄증시-마감] 4거래일 연속 상승…AI·반도체주는 혼조",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CMmJjdVd2WEttWWw2Rld2LXVsRzJJUERSLUthWm51SUFUMVlhamFwWW0yVzM5aXNQeGVaQmRTTmEya2V3VWRJby1Zb2JUM3pGMGkteEtqNmtJa29FVG1ndkpndV9LcGsxMDZEMWU1dXk?oc=5",
+      "published": "Tue, 01 Dec 2026 06:52:08 GMT",
+      "source": "연합인포맥스"
+    },
+    {
+      "title": "반도체 사상 최대 호황인데… \"K반도체 골든타임 1~3년뿐\"",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQkdHYU4yZGJEaFJST3cyN09KNU5ab3A4Tk01TVF6d2tpbnM2QUtLYXlBU1M4Y1E2Q1VIc2c3QXg0TUp4UFpSRnRTNWcxWmFPY0gxTXkyTTctTlBTMXphYU1faDZiaDBzcXJKeDYwelhxbUVmZ2thR2g0Wk1WblhRalgzVQ?oc=5",
+      "published": "Mon, 30 Nov 2026 07:52:50 GMT",
+      "source": "조선일보"
+    },
+    {
+      "title": "낸드값 23개월 만에 하락 전환…11월 D램 값은 1.8% 상승",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQYnZuOXpFN1JQbzB3c3JBWUJyRUZtY1A1aHg1S0lXLUpXSDRmVVFtQ0RRa3ZUVkpXM0FzdkZWZUFDSFkzcEVNaUdjVGtLSFZIdk43Q3BCcWU5Zw?oc=5",
+      "published": "Tue, 01 Dec 2026 06:03:31 GMT",
       "source": "한국경제"
     },
     {
-      "title": "‘반도체·자동차 주춤’…생산·소비·투자 ‘트리플 감소’",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDWXVFd2l1X1ctYm5tMkx1VFdUem9YUnJSbFpwMU5OaGU1aXJQcWVXT3dneEVnempvSGhDUUk3bzBodHJnT1R2TUlHVWR5QWE3XzRJVl9rWkNEaGtVdGJNNXFzN3A?oc=5",
-      "published": "Mon, 30 Nov 2026 00:06:19 GMT",
-      "source": "서울경제TV"
+      "title": "국방반도체법 10일 본격 시행…연구개발·사업자지정 전주기 지원",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PSk8yTDNSOENZRzg1elB4OGk3cmxuaFBRNmhQLXMwSXlBQnhvOEtnMjlhaXU5a3dnTzU5OTdtekV2dDIxVWVQcVhVVnBOaUJFUTlVMXh5Q3VaMlpQTlBjUWQwbkxMME5yU1Iw?oc=5",
+      "published": "Tue, 01 Dec 2026 07:31:21 GMT",
+      "source": "SPN 서울평양뉴스"
+    },
+    {
+      "title": "반도체 초과이익의 세 갈래…한국은 성과급, 미·일은 주주환원, 대만은 증설",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UTTVQRWxORm9oZ2hiT01xT2gxN3l3VHlrRThwV2Zfdk40dXVGUlN1NWlEdlF3TXlKbmtHb0FZemFjWkNHZi1TNWJkeEM4UE0wMkNiVHdLbnhLZGFN?oc=5",
+      "published": "Tue, 01 Dec 2026 05:17:00 GMT",
+      "source": "뉴스핌"
+    },
+    {
+      "title": "ISTE, SK하이닉스 용인향 풉 클리너 수주",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ScDV4VWpXNzFYUGVPMlZMVDVjcnlRdm11ZEdtZW53Z1RULW80aEFXZmIwdW1PM29yREJEcC1wNjRvM1V3eUJma1hlelRmZUt2bGNtZUNRaENPQmVkNlVURVhSQlp1QQ?oc=5",
+      "published": "Tue, 01 Dec 2026 05:53:50 GMT",
+      "source": "디일렉"
+    },
+    {
+      "title": "11월 수출 또 '역대 최대'…반도체 비중 50% 첫 돌파",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3eXJONlZMdmpyM0xLZERXeDdSdElRdUY0MXp0a1JOaEx0dm5ObDFfMVNwLTNocjFkelgxaldLSUVaSWNtcUhhTTdDV0hfOTFjbGJpeV9wMXdOQQ?oc=5",
+      "published": "Tue, 01 Dec 2026 08:24:32 GMT",
+      "source": "한국경제"
+    },
+    {
+      "title": "\"HBM 가격 150% 올린다\"…삼성전자, 실적·주주환원 쌍끌이 기대",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJOUNIVlg1SkFQTWxjVWxfSEk4MjNxOXR5WlcyaWRaWGluN18tdHFaOE9neFg3VXpoZ0k1YkUxVTBMQU9YaTRQbXRlQ201eF9CZ2R2UmhjdThyUQ?oc=5",
+      "published": "Mon, 30 Nov 2026 23:30:27 GMT",
+      "source": "한국경제"
+    },
+    {
+      "title": "기업이 키운 반도체 기술, 탈취해 돈 버나…세메스 기술유출 파문",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsSzhackI2bUVyNml5MUJCZDJjV0d6LW52RkN0RGpjaUJxMVd6YWxxU3g1OW1TNlNrUjFRWm5DSk5KelA5MUtnamltRGdyLXNoX3ZqbVdITGpPaHho?oc=5",
+      "published": "Tue, 01 Dec 2026 07:43:00 GMT",
+      "source": "뉴스핌"
+    },
+    {
+      "title": "3분기 D램 시장 매출 24.5% 증가…삼성전자 1위 수성",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcW1zRFRWR2Y3Z1hmcHJWa2R5NW8wOE9WUjhveUpaMDc1SEEtR2NMd0tZb1RXRmhsMTB1a0NkOEI5Tk4zcGxWWFFtamt0RThDYzVCV2d1OFptZXdrUWhsTkZZVGc2SmVpTWlBTDVwU1FvOWdHblBkNldsX0Y2MUw0Y1NRZHhHZ3BYcFQyYTd0dW1pNXh6emxz?oc=5",
+      "published": "Tue, 01 Dec 2026 07:42:23 GMT",
+      "source": "글로벌이코노믹"
+    },
+    {
+      "title": "반도체 호황 속 소부장 ‘찬바람’⋯ K-공급망 비중 ‘뒷걸음질’",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uYnpNTUpaLWczSmphWU1jX1VHUE82TGo0MlEtbl9Oci15RWdvb19kTjhVMUt6OVdYR1g5UHFaYmhBbWR4Yml2TkRKN3JyVXJya2FNTHVWRm8yQQ?oc=5",
+      "published": "Tue, 01 Dec 2026 07:54:00 GMT",
+      "source": "브릿지경제"
+    },
+    {
+      "title": "반도체로 버틴 한국경제…나머진 '이중 압박'",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wTTNOa1NySnJqQld2YjUyVG00amZKTG1uOXFHMVNtX0VsdGRzTXdzUG5qNUl1SU5zSE9iUGRDRks1SjlJV241Zk1PQWRXSHhtdmF5YlREajZVaEFTWXdaWA?oc=5",
+      "published": "Tue, 01 Dec 2026 08:17:38 GMT",
+      "source": "뉴스토마토"
+    },
+    {
+      "title": "구글 이어 아마존도 AI 반도체 외부 판매, 삼성전자 HBM과 파운드리 고객사 다변화 기회",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JMXhlZkhyWkg1dHl1VHM0LXQ2R1hMRWVnYWZZTUNkZk9ERkp1cmZVV2dKQkNETTRhbXVlN080VzdoNzVYNm1fNHBQaWdmZkZnUDZ3UGVlRlRQTnRlQkVpNlZKdE5PQ2FfWHVNM2phMkxpM3M?oc=5",
+      "published": "Tue, 01 Dec 2026 06:19:46 GMT",
+      "source": "비즈니스포스트"
+    },
+    {
+      "title": "반도체 온기, 너는 언제오니···“내년이면” vs. “지금까지 안 왔는데”",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Yd2FwbGhtT1pxX1VDUVNaSjh4YW9ySk1pVGdwQzhubFc3YlRGbGo2N0tyNEJZOHY3UU1ydGt2cVRYQ1FtakFGSzd2RFFCSC1DdVBQemJOWjEyZ9IBX0FVX3lxTFBKb0dfMEFPNFZ3TTJIaXlWbWR4SHdaTE1HTzd6Q0pwNzhteGlLUGhJNWZkSlJVV3NqQUxjTDlTUDczWXlBVm1rYlVHVFIxa2RUdXZIaFhUUTRFY05nTks4?oc=5",
+      "published": "Mon, 30 Nov 2026 21:00:00 GMT",
+      "source": "경향신문"
+    },
+    {
+      "title": "조선·반도체가 앞서는 내년 수출…기업 82% “올해보다 늘 것”",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iMVVZNjlMekxuaS04ODRHbjc3U1BacjM2aGtpOWZZeEZPb0lIUmN5R19ZVDZtTnpNTFpjNHdvdDdwZE9pb3k4V3I2Vl9GNmtDV08yWmE5UGdkdmxIczduUDRsd2E?oc=5",
+      "published": "Tue, 01 Dec 2026 05:30:23 GMT",
+      "source": "매일일보"
+    },
+    {
+      "title": "군공항 이전·분산배치 변수…전남광주 반도체 특위, 산단 일정 점검",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WQ3VHakROenhpNFMyVUFSeXBBRXFyN25PZjNXekJCSU84MGxPUnJKcVIzZExRMU9fb28yekJhbHI1ZWE0SWlCVzh5Q25MNlB0MkZXYnFueVQxMkJHUkZiQ09wU21JYkdqOU5RQktScw?oc=5",
+      "published": "Tue, 01 Dec 2026 09:01:26 GMT",
+      "source": "진일보 | 전남일보"
+    },
+    {
+      "title": "국방반도체법, 10일 시행…“국방반도체, 미래 핵심 전략자산으로 육성·강군건설 뒷받침”",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0tUFBBQjM4aFl3N1c4eHdmbGdOVGdsb2FBSTVabFNhb0hsWkUtMVM4eE1haVV4azR5SlVRT2d1Q01OM1N3QTZMcUxZWFVRTjlD?oc=5",
+      "published": "Tue, 01 Dec 2026 05:20:42 GMT",
+      "source": "문화일보"
+    },
+    {
+      "title": "“반도체가 신기록 썼다” 수출 1조달러…11월 역대 최대",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lT05ENjNkZmo3R3ptRk1sdFNLR1ZRSy1YQWxHOUd5aEhIVFc1NUxSYnA2V1RGTXo0a3dNNUVuSnpsRHQwUF9qRTVGcGdYT0pVU3lmXzJjRVNwR00?oc=5",
+      "published": "Tue, 01 Dec 2026 05:30:12 GMT",
+      "source": "에너지경제신문"
+    },
+    {
+      "title": "호남 반도체 공업용수 30만t...광주 하수처리장에서 공급",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcWFiUmM5RW4tamtXcEZaUmg4VkFLQ0pMRUkwVDY0d1Q2QzZWVE1tMEFxZVpuVjdFbzlKaXk2bkZvUUVwcU4yTnc4dDc3OWFBN1ZTMXVVODRPU3B2Yl84bU1mZEpQdEE3ZmNzdTN2STBvUWRZaVBTTVlHZUdEWmZqVzd5ZmFzUERzY0l6c1lINGw?oc=5",
+      "published": "Tue, 01 Dec 2026 06:07:00 GMT",
+      "source": "조선일보"
+    },
+    {
+      "title": "'99% 해외의존' 무기용 반도체 자립 시동…국방반도체법 시행",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLU2NCMHlQVmVQM1RiSjlESVdvRkVWMGNNVUU5bDF6U1RwMy1WZGxqUm1PN2F3RmlLRm9wU09mVFJMejRoN0x4MEI0NkxBcGxPQnc?oc=5",
+      "published": "Tue, 01 Dec 2026 06:44:33 GMT",
+      "source": "매일경제 마켓"
+    },
+    {
+      "title": "테크트랜스, 진웅엔지니어링 반도체 부품 도면에 'TAC 표면처리' 적용…공급 체계 구축",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KaGNfUDhuZkhDTGNndHhuWHRyaGFJZDJDZUs1MHdnSHkyYnpIRlF4R2thUDE0QWtoTmRhZHo0aEZiYVRpc1ZhM3NjeXVLUQ?oc=5",
+      "published": "Tue, 01 Dec 2026 07:36:40 GMT",
+      "source": "전자신문"
+    },
+    {
+      "title": "전남광주시, 반도체 투자 전담조직 신설…'1실 삼전·2실 닉스'",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1PMG4yS0NzOGFkLVhONWRnWUJyMVQ4V21HemsyemJNbmFycW9CcGljMUQ3Y2tNUWVrQzdvcHZpUXEwdGZlM20yVVY3Q2N0NG5SVUE?oc=5",
+      "published": "Tue, 01 Dec 2026 05:29:48 GMT",
+      "source": "매일경제 마켓"
+    },
+    {
+      "title": "글로벌 D램 시장 3분기 24.5% 성장...삼성전자 1위·SK하이닉스 추격",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vbzFKZ1hpbUIwSktickg5dTVQQTkzNlFma194NmNYaVY3MXgzNWMtUUpjNUQxeElILWltSW5PaVFkeGJLS09MeFhlX1RLX200S0hfQWxLQ09rcHhUU2NwVHlER2R1OU0?oc=5",
+      "published": "Tue, 01 Dec 2026 07:37:45 GMT",
+      "source": "M이코노미뉴스"
+    },
+    {
+      "title": "하수 정화해 반도체 용수로…전남광주, 하루 30만t 공급한다",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wYUxMYVVUMHJtQ1BmWGRjbE5BaUp0N19vSFh0eFN6b1RrQ1lFZzRJNVFYbElJd1NUMWlTbTRacEVrTl9PTVpTTWNfTE91VGh4MDY0UnI2cWJoSlJJQ0tjSA?oc=5",
+      "published": "Tue, 01 Dec 2026 08:44:00 GMT",
+      "source": "한겨레"
+    },
+    {
+      "title": "반등 또 반등…코스피 5300 눈앞 반도체가 끌었다",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtejVYSUM0em9UdTZVWW1fWXVUSUZmdkw2bUNMVUN4S3BBd0tWYkNlQXM3R3p2V0p3eENMdGFBYVVxMURUWW9lUWtfQ2NwNVgtZGhGLUVFM0cxeDNuWmE5LWY4cHd3U1I30gFuQVVfeXFMT3RwRlMwSjhINURXMVBxRUlFcFpBTHBSZzVNcGlKb1M5eDNNY2RTWHJHUUZZQXM0aTRuZUZ4ZGx0Sy1ERHFTdUl6YkRwQzFxcGhEVWxvTHFuLTFtNEltRHFvaURRUDNvOFV4amFwWVE?oc=5",
+      "published": "Tue, 01 Dec 2026 08:11:55 GMT",
+      "source": "머니투데이"
+    },
+    {
+      "title": "[영상] 세계를 흔드는 핫이슈! 글로벌 반도체 시장 전망",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pTWpxMW9rUlY2SFNjSkU4Rk9TRF96dXp0RDQtbVlaaS1DTmVvdXBUem42c3VWR3pta3FnMm9vbW5KS1NDdG9XcG96VVAzYTBCM1Vocg?oc=5",
+      "published": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "source": "매일경제"
     }
   ],
   "manual": {
