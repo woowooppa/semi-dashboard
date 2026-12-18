@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-17T10:40:21+09:00",
-  "generated_at_utc": "2026-12-17T01:40:21+00:00",
+  "generated_at": "2026-12-18T09:05:37+09:00",
+  "generated_at_utc": "2026-12-18T00:05:37+00:00",
   "prices": {
     "005930.KS": {
       "label": "삼성전자",
       "unit": "KRW",
-      "close": 176700.0,
+      "close": 179000.0,
       "prev_close": 174000.0,
-      "chg_pct": 1.55,
+      "chg_pct": 2.87,
       "date": "2026-12-17",
       "source": "Yahoo",
       "history": [
@@ -1049,16 +1049,16 @@
         },
         {
           "d": "2026-12-17",
-          "c": 176700.0
+          "c": 179000.0
         }
       ]
     },
     "000660.KS": {
       "label": "SK하이닉스",
       "unit": "KRW",
-      "close": 1211000.0,
+      "close": 1224000.0,
       "prev_close": 1176000.0,
-      "chg_pct": 2.98,
+      "chg_pct": 4.08,
       "date": "2026-12-17",
       "source": "Yahoo",
       "history": [
@@ -2100,27 +2100,19 @@
         },
         {
           "d": "2026-12-17",
-          "c": 1211000.0
+          "c": 1224000.0
         }
       ]
     },
     "MU": {
       "label": "마이크론",
       "unit": "USD",
-      "close": 743.26,
-      "prev_close": 739.65,
-      "chg_pct": 0.49,
-      "date": "2026-12-15",
+      "close": 859.81,
+      "prev_close": 801.79,
+      "chg_pct": 7.24,
+      "date": "2026-12-17",
       "source": "Yahoo",
       "history": [
-        {
-          "d": "2025-12-03",
-          "c": 234.16
-        },
-        {
-          "d": "2025-12-04",
-          "c": 226.65
-        },
         {
           "d": "2025-12-05",
           "c": 237.22
@@ -3152,26 +3144,26 @@
         {
           "d": "2026-12-15",
           "c": 743.26
+        },
+        {
+          "d": "2026-12-16",
+          "c": 801.79
+        },
+        {
+          "d": "2026-12-17",
+          "c": 859.81
         }
       ]
     },
     "SOXX": {
       "label": "SOXX",
       "unit": "USD",
-      "close": 128.4,
-      "prev_close": 129.36,
-      "chg_pct": -0.74,
-      "date": "2026-12-15",
+      "close": 148.78,
+      "prev_close": 136.84,
+      "chg_pct": 8.73,
+      "date": "2026-12-17",
       "source": "Yahoo",
       "history": [
-        {
-          "d": "2025-12-03",
-          "c": 103.12
-        },
-        {
-          "d": "2025-12-04",
-          "c": 102.09
-        },
         {
           "d": "2025-12-05",
           "c": 103.13
@@ -4203,6 +4195,14 @@
         {
           "d": "2026-12-15",
           "c": 128.4
+        },
+        {
+          "d": "2026-12-16",
+          "c": 136.84
+        },
+        {
+          "d": "2026-12-17",
+          "c": 148.78
         }
       ]
     }
@@ -4661,16 +4661,88 @@
   },
   "news": [
     {
-      "title": "마이크론 17일 실적 발표…사상 최대 실적 예고에 '고점론' 시험대",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PNVloVFgwdktZaUxGbkdiRFZQUHk0SnoyRHJleVFxRmVJRHQxUzNWYWF3aHhMZjktUk9yUmtEZF81U2NmVlFHb05RT0ZkejljQllwNmlOaHN2Mm9melNXUnFfSHU?oc=5",
-      "published": "Wed, 16 Dec 2026 21:30:00 GMT",
-      "source": "뉴스1"
+      "title": "마이크론 366%↑ 역대 최대 실적 발표…\"내년 HBM 완판\"",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qYU1JSEdpaDJITU1wcTRDZ3pGb2lJalJxcVZPLTh4UVp0UHBZWHphbGgxMVc5Qzl0dnlaWjBmZzJ0RjFFUXFZWlBQdi12ZW1YQzA5ZlRNaWR1V1hWX05oeC1HQm1hZms?oc=5",
+      "published": "Thu, 17 Dec 2026 22:22:00 GMT",
+      "source": "연합뉴스TV"
     },
     {
-      "title": "삼성전자, 美 반도체 투자 1330억달러로 확대…테일러 공장 3곳 더 짓는다",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdXpOSXV4eDV4ZWNmY21yUDQ2c1NkZUJsbnQzS1dxZ2ltenZidTNlRl9qRGRlQlV3YlBQcWNLZW5NNEF2c1ROTHJKWFRUeTJmYWNYc2pCb3plWWZiLTB2ZlFfWG9IQWJ6TlJRWEtDT21WNERZOUFET09razkwbUpsUFdVYw?oc=5",
-      "published": "Wed, 16 Dec 2026 22:56:00 GMT",
+      "title": "700억달러 기대했는데…마이크론, 깜짝 실적에도 주가는 하락",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iXzdkd2NENWVacS1oakxqbVlNTE55ejAyMzVkbndpak1waTNSVGRsWWlaSzVvUFM1eXZ5aVl6dGswU2sxQ1hXbFVZV29vbmpWM1RCNnE1OGRwZw?oc=5",
+      "published": "Thu, 17 Dec 2026 22:52:00 GMT",
+      "source": "한국경제"
+    },
+    {
+      "title": "마이크론 매출 366%↑ 역대 최대…\"내년 HBM 완판\"",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzOXdrWmpmcW1LMU9BNUltbkVkcTBpdDlYeVlrbXhLS1kwdkE4bkJEOEJSQnlnZzhWaW4zV290V0traGhoMjZEbWdreFdNQl9MOHN0THNtSUh2SEXSAWBBVV95cUxPN2NuY2lsZzlLRGs3QW50Q2NQOWt0WUlyOFZndENzbFlwb1lhdC1WU2x6RlliSDVCV0toUl9rOHJPQzNEaTJaVmw2bWtLZEstVV92VUJVemRNRDBtTlFaUlI?oc=5",
+      "published": "Thu, 17 Dec 2026 22:06:22 GMT",
+      "source": "연합뉴스"
+    },
+    {
+      "title": "마이크론, 실적 호조에도 가이던스 실망감…시간외서 주가 급락(상보)",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QZjNVeTNqRTFZZVZlVEVlNGYtVmRhSFAzUmNnU2twOTJKOTloYWk4VlU1NjBPSlhZQU5Dc081clh0LTFVVS1JZkcwZEd6NUIyNnFwd1Y3TUxHMkFKc09OdGVUdnFsbjExUEtmcE5GVVY?oc=5",
+      "published": "Thu, 17 Dec 2026 21:39:12 GMT",
+      "source": "연합인포맥스"
+    },
+    {
+      "title": "마이크론 매출 366%↑ 역대 최대‥\"내년 HBM 완판\"",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KQ1BIX3FXQnQxTTF5dkNqVGQ5WUJlWGd5WWx5QmtTQVdRMWZveGxmbmFkY2E4MENJdmJWbzVGRFRJb3lTUjB4RVo2U1loRXV3dmNtU0lXNnZLMThhV19nNGlnVS1WUWYxYlJ3WE9zSy1jX3FvanfSAXZBVV95cUxORTB0SHhvQlRpQmRoX2N3T00zWkhwRzEwaEdFT1d4aHFiMF9EZTlGTExOQ09tbFJGcGxlNVJvUzhBaDMzMzNoTXFtZDBLOGtJclBtUzdFRnF3QkdzeEY5U3llajNmOTg5b1lwZFVuSXVFOWxzZE93?oc=5",
+      "published": "Thu, 17 Dec 2026 22:53:12 GMT",
+      "source": "MBC 뉴스"
+    },
+    {
+      "title": "美 마이크론, AI 특수에 분기 영업이익 70조 ‘사상 최대’",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRThBeVlDSEI4cTZlYm85RlZqU0ZCYVc5S1RsaGpqeWtucjN1R29fUWVLdGo5VFcxTm03cFQxS0QzNmd1bmdYSlNCRXRvek5yT21PelFGeUpxOWFQdUZHMmhXSm5MZGxPeUdiTDdBenFZUWJYdE5HeGpPV1hxNHRmaS1vaw?oc=5",
+      "published": "Thu, 17 Dec 2026 23:26:00 GMT",
       "source": "조선일보"
+    },
+    {
+      "title": "마이크론 테크놀로지 Q1 실적, 수익 예상치를 넘어",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UWjNRQUFzczBidlVRYm1PLTBFeUtHbDhWcWRvMUIyTVNNUmFZRWg4dHNSZkNJOE56VDZZblZtbl9kLWQ1QzhzaXBQS2QtQjEyYmowRjVqNTltTm5qWERjbTAyNUM?oc=5",
+      "published": "Thu, 17 Dec 2026 21:07:00 GMT",
+      "source": "Investing.com 한국어"
+    },
+    {
+      "title": "마이크론, 분기 매출 636억달러 '역대 최대'…내년 HBM 완판",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBQam9Qd2cyNzhPZlZ4dlI5TFQ3ZnBsS3hiUnB5MXhJYkREWTBXSWg3Y296X0V4emtxaE5zYmg4SWtkaTlyM0ZoQjZxZmFRUQ?oc=5",
+      "published": "Thu, 17 Dec 2026 23:03:59 GMT",
+      "source": "전자신문"
+    },
+    {
+      "title": "마이크론 실적 앞두고 삼성·하이닉스 상승",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5RZEJMSHhpZndINW16LXNLMXdFdDZubjVPR1RqWEVDa3lYQUs1VlZMcUFGOE8zNVJ6MWZCZVUtYTBfMmFfRG12dnlMZ09FSm95VWtIM1NxYXFSX19XNkRnc3U3Y1E2dm5FNTR2Nl9ubw?oc=5",
+      "published": "Thu, 17 Dec 2026 21:41:28 GMT",
+      "source": "전남일보|진일보"
+    },
+    {
+      "title": "마이크론 분기 매출 4.7배로…美 HBM 후공정에 250억 달러 투자",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aam42S1gxMnl1QU00ajRfaUROdWpZLXBiRDNBb0NwdnRsNG1JVzJkWTF5Mm0wZ3MwYTczVWszdTBaaXBXby1sUkx5elVYSlpCZHR0QWw4VDg?oc=5",
+      "published": "Thu, 17 Dec 2026 23:39:12 GMT",
+      "source": "포커스타임즈"
+    },
+    {
+      "title": "마이크론, 美 첫 HBM 첨단 패키징 거점 구축 [외신 헤드라인]",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aSG02cmNrQ3R6OGhHTTRicHV5cGFJUXN1NnBrRExLYWlwUkxnNmJjWlN6MTZTelB3SlBCMkd5RS1MRW5mMmY4emdWaGI0d2dOd0930gFYQVVfeXFMUHRlVnA3cUpaNEZ6dHRhcGh4SXlrX3d2Qkc0NUUyYTlaQXhBb1RTNVNqOE1FOU9LQ0xJanBTelphbTdiMUxwcy1uNEpRbzByNEhIX1RFY3FhWA?oc=5",
+      "published": "Thu, 17 Dec 2026 21:00:00 GMT",
+      "source": "SBS Biz"
+    },
+    {
+      "title": "마이크론, 매출 366% 폭증에도 주가 하락…\"내년 HBM 완판\"",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UbXdPWk1BMkhVZzhlZUVTZmN6SWx1d0NBUmQxV1ZQUGx0aU8wTXhxa3lDMjl1NG5rYzZlMHZ1TmhrLWprc0FUZEtNYUtENjVTdzlMTVJEektIaUpmdHBqTTI0aTBMdTBGYjNjVm5PNA?oc=5",
+      "published": "Thu, 17 Dec 2026 23:55:00 GMT",
+      "source": "조세일보"
+    },
+    {
+      "title": "마이크론, 2028년까지 공급 부족 전망…HBM 내년 완판(종합)",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1hcVRwYU95Y19FZlExXzFrOW5nQkFTZ3lRTmg3TGpETW9NQ0xGcXYzaDVVMnhiaktjcW5SUy1sdkJmWEFiUzJ4bEs3Ymd3WE9BS0E?oc=5",
+      "published": "Thu, 17 Dec 2026 23:29:48 GMT",
+      "source": "매일경제 마켓"
+    },
+    {
+      "title": "[김대호 인물] 마이크론 HBM 컨콜...메흐로트라",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMFk4YXRVV3BCQWZwSmNoNWJVc1RqeGdSRnI3eC1pYWxTMXZhTGx1N01ZVlNvWlVEVGtlU3dtbk52anV0TlV2cVpnaEJRemwtUWc4ZmRiUkM1Qk9SVzRfdkJmd0hsSDJ3R0lQLUpoeUIwSmNFeXExb2oxUEhqNnFFR2Fn?oc=5",
+      "published": "Thu, 17 Dec 2026 23:22:58 GMT",
+      "source": "글로벌이코노믹"
     },
     {
       "title": "中반도체업계 원로 \"5년뒤 AI칩 스타트업 두세곳만 살아남을 것\"",
@@ -4679,226 +4751,154 @@
       "source": "연합뉴스"
     },
     {
-      "title": "애플, 마이크론과 11조5000억원 규모 메모리 공급 계약",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5aakNtTnRQMldHZzJhcjFPMXYyZDJZS21pUXNzMzAwaHBWMlRZUy1ZQnZxRzhkeExhTExMM1ZDeVVfS0pFM0h3bll6SHF5dnJhcktkVHZvVWo0QTVpd0xuc1lsMmk?oc=5",
-      "published": "Wed, 16 Dec 2026 23:41:45 GMT",
-      "source": "매일일보"
+      "title": "마이크론, 美 HBM 생산에 250억달러 추가 투자…AI 수요 대응",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MRFV4bFdGd3hKeVYtSklEWm1JSEhmcVh3MmJuZWhhTkRMd3Z5VHFxTUFtajgxbTRBNU5CbHM4LW00eFBaTElwS2NTN2oyUjVHMVEyUnE5Vk9VNFEzTWt1RFNYVVpPYnEyeHcxNDBVTmw?oc=5",
+      "published": "Thu, 17 Dec 2026 21:32:35 GMT",
+      "source": "연합인포맥스"
     },
     {
-      "title": "AI 붐이 부른 ‘가격 역전’… 기존 범용 DRAM 가격이 첨단 HBM 추월",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNc2duckl6ek9GeU5HVkRONlkzNDd4Nkd0WF9qc2t5VmVtc19LQ2hCMXNpc3JldmZfcWotczhNMXlPRkVhSkVKWEtyYlR4c0pVMVItNzlVbXQ4aTUwYl9LdGZjN3JiOU9yaDBGdkdZYXBEck9BME4wbkVjT1hHZjFaUkZR?oc=5",
-      "published": "Wed, 16 Dec 2026 23:34:41 GMT",
-      "source": "글로벌이코노믹"
+      "title": "'반도체 랠리' 뉴욕증시 급등‥마이크론 실적 '최대'",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VVGNsMEJxOGp1dlZHa3R6RUZZSDBUOUlXVUJLOHEtNEhkOWRYS0pSeW5sRmhEWS1IU1Y0dzFad0VTQU5ublNFcFlUTDdJQk9wN0NTX0NweUpsMnhwX2hxWUhpUWJQQ3o2SUl4b0s0WmhGYXVXY3FKSGU4NNIBe0FVX3lxTFBWZ3p4eTAxUC1ZRTA5Z09SYzBtUXMwTFFwVFZsWWI0LV9yWVpiTGwwekVRQ2tvLVZ4TVdkel82M00tdE1zejJRRHo2VTlBNUFUczRKUUlIODFSUjkteUM1Wm1UbEg2aW1lcG9KczM5aDR3eTY5V20ydDhmVQ?oc=5",
+      "published": "Thu, 17 Dec 2026 22:13:52 GMT",
+      "source": "MBC 뉴스"
     },
     {
-      "title": "삼성전자, 美 180조원 베팅…반도체 생산부터 패키징까지",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5HUVJaRlFtcl9EVVhUU0h6Nzh5Y3Q3LVplanpvOEZoY3lHSUdNRHdnNThKSEJ3U21QRlRqTExGVS1zemxCSlAtT1YxOA?oc=5",
-      "published": "Wed, 16 Dec 2026 21:55:06 GMT",
+      "title": "마이크론, 안방에 첫 HBM 패키징 거점 세운다",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FQzNpbXkyeWVHVEthT1FvRi15MExGNG1qTGhCdEV3c211WUIxSEd3alJ6WC1nTGY1aFFSMVFla05FQ1A0WmpRYkRfeG9IRG5TdHhz0gFYQVVfeXFMTkJDX0VIdUt5d0NRRjhMZ0ZwT1RGblVySXpWWEZtS1dCREthbnR3VHdtSUdBLWVBX1NUVEVLS1hjdXVEek4zSnpNYU9oREQ3WkNMSjR3NXFEVg?oc=5",
+      "published": "Thu, 17 Dec 2026 19:25:00 GMT",
+      "source": "SBS Biz"
+    },
+    {
+      "title": "마이크론 실적 앞두고 '반도체 랠리'‥뉴욕증시 급등",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5yN2gxRWdnZVhhaFY4c2YwLXhqT2h0OWIzaG84WGxxSmpvbHBNdVJfSHhmdWNUcERCY3QtWmhLdDduRDhpRmMzRFpOUXpBcjRtMjZNa1ppbEdjdV9GYXJybUhYaVItNEtRYlZ6WHNVZVNSbkJfcU9CX0Z4b9IBe0FVX3lxTE9YRGdVSU5qZlVYTDBWc25rbzdUQzc3dm1RLWRkVWhCMDJoejhla2dmX09xUlJob3NLakY1eU5JcUM0YmdmVmhMWkw2dXhWek9DTnloc1lkT2RKZE15ck81OVFOREQ1bmJkdnJ1d3BERDk4QzVrNVhWNWNFQQ?oc=5",
+      "published": "Thu, 17 Dec 2026 21:12:29 GMT",
+      "source": "MBC 뉴스"
+    },
+    {
+      "title": "SK하이닉스, 웨이퍼 4% 늘려 D램 30% 더 만든다",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBZdVFaT2JmV3NuSWotRzV3bnZvbnljamVRU05uUHowUzA3WlBsNWk1ZXpYbXpwM083b2xRbG81NjdfRDFiN3FBN3p6Y1FhVUk?oc=5",
+      "published": "Thu, 17 Dec 2026 22:00:00 GMT",
+      "source": "딜사이트"
+    },
+    {
+      "title": "마이크론, 뉴욕에 美 첫 HBM 패키징 공장 짓는다…33조원 투입",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBVdFdSRUlTR0F6SkdaVDdwLWlYNVoxdWZoMmdYUWI0MjVtd1dlMDNFRWhBdlJBSmlmbWlGc1VCNW13Tkw0dEZmaVE5UQ?oc=5",
+      "published": "Thu, 17 Dec 2026 22:17:19 GMT",
       "source": "아이뉴스24"
     },
     {
-      "title": "애플, 마이크론과 11조 원대 '반도체 동맹'…삼성·SK하이닉스 긴장",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wamFJcFBpZW5vR0ZUY2dBemRBR3BoV1BoRmNteDNqQ2k2MzBsM21TQktKUkNiTXhSYkVvZS1Cb3Y4Wjd0SUxSR2lMU0F4QWxKOFpZWWtRaE4taHVLYlQzNjhR?oc=5",
-      "published": "Wed, 16 Dec 2026 23:05:02 GMT",
-      "source": "KBC광주방송"
+      "title": "마이크론, 한달새 주가 35%↑…메모리 슈퍼사이클 증명할까[오미주]",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKOHNZTF8yWFNpOWw4TjFLcWFMMmlfeUMwRTJVYmxxbDRCQ1FNWjdiQjhza0RfTTJDeUhmTGFKZEdLMTh5MHVsYk9hbl8wVDl4ZUIwUTJIVV9LbVJnOWNiejMtbFgySEhu0gFuQVVfeXFMTThVQTJ2cXM5U0NsRDRZTWs5TVlGWkhtN2dpeW5IdFVxYUNsOTQ1aC1PZjV6OTdmdlpUaVJMd3d6ZUtxWHZFckROb1pKUTFfZm9RaUFHWmgxNkF5NU96OFFQSnA5djVDekhObnpvM3c?oc=5",
+      "published": "Thu, 17 Dec 2026 22:31:27 GMT",
+      "source": "머니투데이"
     },
     {
-      "title": "애플·마이크론, 11조5000억원 ‘미국산 메모리’ 동맹",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nem9OU1Y5dXlBRnIxY2JsMWY3MjNLcTJxS05QV2tjWFFoTVB4Y040cFVucmphb1hYM1BBZWJ1ZnhxTzl2N2hLX1gzTndBRlVVVkgtck1Ldm5TUkl0Vl8yMWlob0k?oc=5",
-      "published": "Wed, 16 Dec 2026 23:03:49 GMT",
+      "title": "마이크론, 호실적에도 시간외 4%↓…고개 드는 메모리 고점론[마켓핫]",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPbm1pNl83emh2emlxa2dEVURpY3hWM3doTXZLaTFQR3I1QldsLTRpSEpfblMwR3oxNVlSX2RpRjhibFZCdXFUNkItWUt2NS13UUkxcQ?oc=5",
+      "published": "Thu, 17 Dec 2026 22:21:00 GMT",
+      "source": "이투데이"
+    },
+    {
+      "title": "마이크론, 분기 매출 85조원 '역대 최대'…\"내년 HBM 이미 완판\"",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBZGotRlB4c0JmYmxxV3dsMzBMZmhjeXVlbkVHMWE5TjVpdWZiQWNtMkxQY3c1NFdNc2x3dENaNGtiWUFqTkk2N1RWV2pMQ0FJZm9hNVBXRmh5X2ZpOFdiUF9oa0g?oc=5",
+      "published": "Thu, 17 Dec 2026 23:37:32 GMT",
       "source": "서울경제TV"
     },
     {
-      "title": "삼성전자·SK하이닉스 2조5000억 팔고 반도체 ETF 담은 외국인…왜?",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5QRVVJWFlWUE5SZkM0WmNoRDRsOEZuWjhmY2xCVmNodHI1bGVvVlBhOGpTUml3b2otT2NtMnFHRXQwUDl6M2RNMzdqYmRLVzB2VlR0cGtVaVRKdk1wSklPdUZheVM?oc=5",
-      "published": "Thu, 17 Dec 2026 01:25:48 GMT",
-      "source": "용인신문"
+      "title": "[김대호 인물] 마이크론 메흐로트라(Mehrotra)... 메모리 반도체 만년 3위의 반란",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMDBkaDVQdWVTQjE4d0Z5OXNHemtlUFB4bExST0t5dU1UTUpmOWcySjVEcm1neGdRR2lIRndBa1RhRkh2WTM4SDZ5RjRNS09LZC1GMG5iZkNPenQtMzA2XzVqRGxGbVdQa1JBWDZGMlRWRGdwVnVaQWRqeTh5Tkg0NVN3?oc=5",
+      "published": "Thu, 17 Dec 2026 19:19:04 GMT",
+      "source": "글로벌이코노믹"
     },
     {
-      "title": "[해외시황] 뉴욕증시, 애플·마이크론發 반도체 훈풍에 '반등'…나스닥 1.48%↑",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FT3RsY0ZhQy1RUWxucm9iTkFtMkF1aFhPaDZLQV9pRHVUMFlvbzBSWENrY0wxNkF1SUtvbGJsZnhlYjBTWm1UN1djYWFjZUNVS3h2WVhMaVNJVWRndG5ZNQ?oc=5",
-      "published": "Wed, 16 Dec 2026 23:42:14 GMT",
-      "source": "프라임경제"
+      "title": "애플, '미국산 메모리' 쓴다…마이크론과 11.5조 '메모리 동맹'",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUZkNxZmdKd1hUQXVJekZOblFZTk01UUVtZllFbXFhLVFhMmp6UUllQm9BbzM0Y3JFcUZFajd5TmIzSXhVRk9WUEV5Y0FscWxuNENNVThORkJoNlRjcjRnai00SExhaDB00gFuQVVfeXFMTmZqSzJmY25neEMxbEM2OFpfUFVCaWRibWIzLUxIcGVBdE9ERWtGYndaTmFjSVFVQ3ZpY2l4SnI1bF91Vzd0ZG1HMXpVNGhfcEZCdGxNNmp0akJIYlFJbFFreXJmU1pqVmZRVkxGMUE?oc=5",
+      "published": "Thu, 17 Dec 2026 23:11:52 GMT",
+      "source": "머니투데이"
     },
     {
-      "title": "삼성전자 1,330억 달러의 미국 반도체 투자…메모리 강자에서 AI 반도체 통합 생산기업으로",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsa0dWaU42eDFRV2lPUHVGdGY0dHBrRG10MGdnbHdweE5BNWtYT1c0cVV0MFRaYVBGRzJfc2haSVE5QzJSdE5tTHpnQmg4S1BsaE1SazAydXQ2eUVlQ2dvNGdHTjVXNVln?oc=5",
-      "published": "Wed, 16 Dec 2026 23:17:00 GMT",
-      "source": "시사프리즘"
+      "title": "마이크론 매출 366% 폭증 … 내년 HBM 물량 사실상 완판",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UdGJmbm1BVVNfREdtaW5BbExNVUZLMzdabXNYcmtyN0xIMEpuSEJwU2ZWRFYwLXdMaXMwSElOTWFCY0h4VFB2R2Z4SUNpMGJ6UUFIX082WmF6WUdvcnZwMlJpX2l3dFFsa1hxSmZ5bXV5NTFsTWVYQUlpSdIBgAFBVV95cUxQRXd5YnpwZGViSW5BQTBndW5OaUVPaUhiV1REazgyTTFYUFlxRTRHZzN5eVIzTnE4WkdzemlOVzByb3pldGhJeEY5RkJwTEhfbWI5RzBkX25YSFc2WXFiVnoycHRkbGJpVUVzUERUUmNZWTJTMUphczF5cEYwdWlpZA?oc=5",
+      "published": "Thu, 17 Dec 2026 23:16:21 GMT",
+      "source": "뉴데일리"
     },
     {
-      "title": "애플·마이크론, 11조원 규모 협력…美서 첨단 D램 양산",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE01azQyaUgwTWlrTkM3aC0wc19Scjd4dkxXVXI0dFU3YmhRZzgzZ3dVZDh5ZEpMY19IT2I1cFpweks4NDROUkVXTmtucDVubzMtS3Z1NEp3?oc=5",
-      "published": "Wed, 16 Dec 2026 23:21:54 GMT",
+      "title": "마이크론 실적, 시장 예상 상회…장중 7% 급등 뒤 시간외 5%대 하락",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DQkQ3SWt2UnUwRXhpUUx2bDZaQUdUT09LaXByMkY0MzhKTlM1RlpiMEFTR3ZycjROU21VWm1LZjVQVEdBT2xMRmVhUkVNN290LXk3UVJKQ1lHVkF5a2RaTVlFLXNoTy1f0gFuQVVfeXFMTl9pM2ZFU0VVcHNCXzNvRkY1Z0Npb3pSMlZ3Y0ZXSV9GYXN5eWhmM3JCSHN3eGt6cTlQUGRhd0ZZZ2FKLTQzajNJaXVkU3NfdHVHZXRyVXVCZTVnSy1RS0pTdnRxRzR4Rm9xeGw3T1E?oc=5",
+      "published": "Thu, 17 Dec 2026 22:07:53 GMT",
+      "source": "머니투데이"
+    },
+    {
+      "title": "마이크론, 견조한 실적에도 기대 이하 전망에 시간외 급락",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zcmd4eWlpYk4zY3FwcnpUREE0dHlub0NwYjRoLUVRcmFGYVg4RDdzV0N1TXFvVDJxeElsZVdiWVYwdkQtcHhYdF9aT1g5b1JYM0JBaDZadnZpb1R6Zm94dHFPSHRmNm1R0gFsQVVfeXFMTVpRYWRiOVpyYWM5ZEtnTVpxR3o5aGF3ZExpWE92SVZKV3FVeXduNVhQVFUwdm9OTW95aGRzdHJFQWxnX0pHcHRCNlI2NEJkR1ozRFNIem9yMjNxd3k1bDNUamxqZU5KTGR1VDgt?oc=5",
+      "published": "Thu, 17 Dec 2026 23:04:20 GMT",
+      "source": "블로터"
+    },
+    {
+      "title": "미국서 20년 만의 대규모 패키징 공장…마이크론, HBM 첨단 패키징 위해 250억달러 투자",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wZlZkOUtHLTBYc1loUmRoYXFnOWFvaTdYRjItMUpuel9idm1fcW1FcU5MT2NaRmhRY3JSdEN0N1FBaTFvTUdZSDhXWEItbTVrdDFvY0ZUTkVqTWdLVWhoREhmQVM?oc=5",
+      "published": "Thu, 17 Dec 2026 23:48:03 GMT",
+      "source": "디지털데일리"
+    },
+    {
+      "title": "마이크론, 2027년 HBM 물량 대부분 선점 계약…AI 메모리 공급 경쟁 격화",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84bmRwSDNEUzI1OXV5OUgzd0Rad2hVdzFQY3lJeUkwM1h4MDk2R1UyWEhnMlFxamozM1Rpb0VrZ3p4SC0ya2hveGIxV0EyclJjd1prZjkzUExYNUxwUGVHb3E0NFIxa00?oc=5",
+      "published": "Thu, 17 Dec 2026 22:20:46 GMT",
+      "source": "제민일보"
+    },
+    {
+      "title": "'마이크론 장벽'에 막힌 삼전닉스 … \"산타가 밤새 왔다 선물 없이 돌아갔다\"",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1yS1pwV3JKS1p5cTgyWUZwQVdOMlk1TlNPVXFEd0V2WHMzZmQ1RzFvZjJrOVpHbW43V1BWWjNXVkNnQTZBSjRCMjRiYXA5S09qSEFveGFiMkxPSTUwTHR0M2MxUzA1NFh6cEx1d0JCQklVNlYyVmVJb0dEUdIBgAFBVV95cUxOcXFVLTdSNWpSaWxXSlJDXy1hXzktMnZWUnloS25VV3lMWGZjWEpNQ2ZOblBBMWNrUkQyTXRfeFBRMWZ3MWY1cnFHVmVKQkU0bmdReUY0ajEtUVNjNWFLX3hLYU1QVlB4OU01MlRRbnp3OGZCRkoyX05GY25zVkJESg?oc=5",
+      "published": "Thu, 17 Dec 2026 23:05:03 GMT",
+      "source": "뉴데일리 경제"
+    },
+    {
+      "title": "마이크론, 영업익 71조 '사상 최대'…다음 분기 전망도 기대 웃돌아",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB6OVRSVFZxLUxPZmJLY0IwVEN2ai1yNU0zZG42STgzQUtpYzR3WGJBWnE5VDZ6MEdxZW9YRzVWZkdiUHdENFNqMHYwbw?oc=5",
+      "published": "Thu, 17 Dec 2026 21:46:13 GMT",
+      "source": "아이뉴스24"
+    },
+    {
+      "title": "마이크론, 美에 첫 HBM 패키징 팹 구축…33.5조 투자",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sNGt4OVNJc2lGVzFHMWI1Y0JCWUY3Q1NTUnFJRERibnZfRWFUczRyZUlCR2h6MU9WQTBzUXFiUmxGX2tfZzlMUHM0a2x4ODBNU0FWTnlB?oc=5",
+      "published": "Thu, 17 Dec 2026 23:17:40 GMT",
       "source": "지디넷코리아"
     },
     {
-      "title": "“반도체만 믿고 가도 될까”…증권가가 추천하는 내년 투자 포트폴리오는?",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1COXJIdG82NVpIS0ZnRUZMY0pScXBVcWh5LXFkSVdwSkhZR2pzVU9hQl9ROGF4TUpWOGpKZC1ubk84OXFIWVJPcS1wQU81R043TWc?oc=5",
-      "published": "Wed, 16 Dec 2026 04:32:50 GMT",
+      "title": "KB증권, “2028년 반도체 공급 과잉 우려는 시기상조”",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVnpyUUk5MmtUbm1rSVV1R29rNFB3OGRWQ0FSMTQ2M2huQnp4NkxWYmRjRFdJQWZzYnhtV1ZrWWUzbGJuNkdWNVk2bHUyLWZ2Tkl1eXpkVkU4aFVUd19FR3FGZkZLUmZ5VnBjR25RUTJtZ2xVUklHeDR4d0xJeTU5YVlnRHhhWVUz0gGcAUFVX3lxTFB0RzJvOUprc08zcm40RkJnQ1BWelJpMndHX1BrY1RSRmdhS0J5SzI2VzlKNnZpemVlV3VzUmVEMTdORVZfdlhZUktLQWZCQi1OV3ZScldoc0VtTDZ3V2o0MzFfdFN5Z29TX1BKY012V1EyUnRHQWZoVmpEdFh5RUpuc0haT25sT2w2REpEdEJTNExrekllLXNFdHY0TQ?oc=5",
+      "published": "Thu, 17 Dec 2026 23:26:00 GMT",
+      "source": "Chosunbiz"
+    },
+    {
+      "title": "코스피 5150선 회복…이제 눈은 마이크론 실적으로",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GeFdZdFZNTEg3NTBNQkxOY28tOTYtOHNaSU41aW1OaWw3eWlBV1BXRDNZNTA0OW1vb29QdG52MFR2X25sSFdpb2duRlN3bUVwZ3plTEdzLUlyYUE4YVJHbzQxdlIxTUda0gFuQVVfeXFMT054dG9NdDFDbl9nV3hWTHZLbk9qblBCRDI5Tk1VWHc4TGE4d3pPbXZEaTlKdWxnQkRkQXRkMXFjTXBsdXhBTEt3QW9uSktoTWVEaFVHdDF5Q1RqeXBNNmY3RUUyc3k1ekVOaFhGT1E?oc=5",
+      "published": "Thu, 17 Dec 2026 21:08:28 GMT",
+      "source": "머니투데이"
+    },
+    {
+      "title": "[속보] 마이크론, 분기 영업익 71조원 육박…매출·영업익 사상 최대",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1DRGhtaHoxVTQ3M19yaXBValp5b3JkbVB1aGpXVHRoanZrd2FUUjVjbll3dURqLVR1ZXFMN0V0MW0xcUpNRHhQbm40UQ?oc=5",
+      "published": "Thu, 17 Dec 2026 21:30:25 GMT",
+      "source": "아이뉴스24"
+    },
+    {
+      "title": "키움證 \"코스피, 반도체 훈풍에 상승출발 전망…마이크론·BOJ 변수\"",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MRDhiNDVnSU0xOTN6NV9ZNFMtNVBtR2Fhenp3YklJVEQyTU9OVWs4aXo4VC1Fd0RyekU3Q2xxQkdvLThtb3JGU2owQkVqX0d4ekdJV2NIUFo4QklkajNpVlZzQm1lRXZ2YjJrLXNvZmg?oc=5",
+      "published": "Thu, 17 Dec 2026 23:27:25 GMT",
+      "source": "연합인포맥스"
+    },
+    {
+      "title": "마이크론 실적 잘 나오면 삼전닉스도 오른다?…지난 성적표 뜯어보니",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Bb0kwM0JzNHJOcEVrMXVCaVN3c1NUaG56VEcyMWlCQkNINHI3ckk1WDJrQk1SaXFYblNzVE9rdkpyX1BsU3ZGX3c5Wll4bEV2Nnc?oc=5",
+      "published": "Thu, 17 Dec 2026 06:28:17 GMT",
       "source": "매일경제"
     },
     {
-      "title": "D램 현물 가격 하락… 메모리 초호황기 정점 오나",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ0QzalRDUGlyQk5NYUc3OTF0LXVtSFhEXzhVNXlCZ0FObkRJM1djUF82VHpVVkdxTlhWTjFheXBHS1ExN3UyRkJTbHJiT0dqbU96Zkh5MEZjMEI4WXFHQVlLR3REY1RRZVNRWkNSQUNNSi1UMXBoVGJjV1R0UXNvLXJobw?oc=5",
-      "published": "Wed, 16 Dec 2026 15:34:00 GMT",
-      "source": "조선일보"
-    },
-    {
-      "title": "마이크론 PER 4.5배·SK하이닉스 3.4배…저평가 주장에 매수 적기론 부상",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZjNvT2lNa1pfa2tzazJuU1o5NnFwZEZXSW5vTThGU2Y1ZFl6U2Q0WGs3cW1PM2laWE1VOTY1WkpDU0hhanptOXVxcU5WbDJzOUNkQjlPTEYxenpRQlFJR3dtMkplX2NpbmE2SkJlMnd5YkpSbTQ3SW1Jb0xwTXR5My13?oc=5",
-      "published": "Wed, 16 Dec 2026 22:19:15 GMT",
-      "source": "글로벌이코노믹"
-    },
-    {
-      "title": "삼성, 美에 'AI 반도체 턴키' 거점 구축…메모리 생산은 언급 안 했다",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUNHYyTmdZWmE5eTBPRURGMkpJc1VOWXF5eTR1ZmYtaHNBZ08zU0hDWEhJWEh3RUlBQ1J4ZHJ6dl9hWWVFblR5NmhnLThVNTRSOTNuUE1yQ1Q0dw?oc=5",
-      "published": "Wed, 16 Dec 2026 17:07:46 GMT",
-      "source": "한국경제"
-    },
-    {
-      "title": "삼성전자도 TSMC도…美 텍사스로 몰리는 반도체 기업들",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jSmsxS2U1Tll6R0VqaFpoMF9rbDI0Vy03cTlWQThEY29CdEwzbl9sVWpQTUdrUUpmaGpxT2dkOUNXQV9EOUNXSFg4VQ?oc=5",
-      "published": "Wed, 16 Dec 2026 22:07:21 GMT",
+      "title": "[컨콜] 마이크론 \"내년 HBM 완판…일부 2030년 이후까지 계약 연장\"",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1DdFlzTXF1T21yUTVJUjJEaTFNa1RTeDBZUWhkNG9CVnVKR3VtWHJjblBJTTFTMGVIUWd6YXhZRDB5dVVRY1M4MHNMcw?oc=5",
+      "published": "Thu, 17 Dec 2026 22:39:53 GMT",
       "source": "아이뉴스24"
-    },
-    {
-      "title": "애플·마이크론 85억달러 계약에 반도체주 반등… 나스닥 1.5% 올라",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTmFnNGg3Q2FvbUZha2tyTmlIWEczSGVCeFBvUkFEUFRFUVVkV29uQ2l2OWZYUHNBMmRHODdmaExCcnJTdGpxNTg0eGhneC1BR2o2TDdPd3VOUk5TUFNpVkVILWhwdVMwbWYwTnYtV1VNNkxYamo0aldRdURHdG9lV0dQNGlUMWxn?oc=5",
-      "published": "Wed, 16 Dec 2026 22:31:00 GMT",
-      "source": "조선일보"
-    },
-    {
-      "title": "中 반도체, 미세공정 대신 설계 혁신으로 美 제재 돌파 모색",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQY05qMFJQdUNpTTNEWFBpTk5ndG41bGtQNWpsc19kQUxHcDhzZGszRDY0UkQ4bHpvMlpUQUs2OVFPV200Tk1MVDlpelhTUEw3OF9Ic1oxdFdLY09qTTd4TGdLeDdoajJvWE5BbTZkd2RRSnZaTU9rLVJJVGx0N1J1TkdB?oc=5",
-      "published": "Thu, 17 Dec 2026 00:14:40 GMT",
-      "source": "글로벌이코노믹"
-    },
-    {
-      "title": "내년 GPU 추월하는 ASIC…AI 반도체 '설계의 시대' 열리나",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5yeFBPRmV5Tm1lNEdKUXMxWkp4T0tPbWFWWE5qS002dDZKX2c3a0ZwTHBMWW9HUDdMelVhWm5XdnpWV3VZZ01SbnRjNjktd2dHYmFPekpHQzQzTWdzc0dqTmoxbjJoTmNxWDJYeW0tYTFlUQ?oc=5",
-      "published": "Wed, 16 Dec 2026 23:46:04 GMT",
-      "source": "KB Think"
-    },
-    {
-      "title": "[게시판] 방위사업청, 2026 국방반도체 발전포럼",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CNlRxX3NMYVVzamtvbmhWcUlTcDlxd08zSXVtMmU1X2JLVEtmRHVnVDZJLXR4a0ZOZVc2bm54RHRHYzFVbjN4alRpcDJTcEY0MGJOUjVCU1ktNEnSAWBBVV95cUxQckVVWXFOQW01amRCZzM5TTJ6RW9HUThqeU5XTzh6R0xFNWhScXU0ZGZxU0ZYYW9IOERvcDFOb0pXcFpYU01XU2w5NUxBam1ISWl2MG81Zjl1WklxeU8wRVk?oc=5",
-      "published": "Wed, 16 Dec 2026 23:37:33 GMT",
-      "source": "연합뉴스"
-    },
-    {
-      "title": "[2026결산] 반도체 질주에 수출 1조달러…국민소득 4만달러 시대 열었다",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50QUZRSWVPWjlvNFhXdE5kRmhRR1VpWld0OWhiZHBkZ2M4Z2w2REFLa0ZEdkxYYzh4Nmw3amNtd0tMcmVNWVVpWWpTMFRmM0lLNVNxOERWU3Z5QzDSAWBBVV95cUxQSmM1cmhMVTNiYjl0LTlzVXhCdlNJa0k3anJYUFpWNTI3cWVGWkowZ2d2clotWFIxeWlVUXU5azFQU2MzOUlEZmZIZkpCY2tVeHhlRTNCSlBzd29mUjlncko?oc=5",
-      "published": "Wed, 16 Dec 2026 22:11:25 GMT",
-      "source": "연합뉴스"
-    },
-    {
-      "title": "美기술주, 마이크론-애플 계약·中 협력설에 급등",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85b3ZNaXlfdWE3QlhlWlVQV2tfNkh5aFRkcUVXbDVhSGxtb2NrcWNwSkRlX0NFUzEwN04yR3Jqc0RXZWRjX2Y1WTJpWDRlSWxNRXFMMmU1T2tZYnPSAWBBVV95cUxPcHZWQWREQ09CS2YzUjh5N1g0MjltTVp0UGlRSFNxdWhPeWRnNGtrLVljejlSQm55eUxvd19pd3pKQzBjVFBRd1lFb1ZIV1kzdGlxTkhhMENaT0Z1SkdvT04?oc=5",
-      "published": "Wed, 16 Dec 2026 21:33:35 GMT",
-      "source": "연합뉴스"
-    },
-    {
-      "title": "필라델피아 반도체지수 6% 급등…엔비디아 3.4%·마이크론 7.9%↑",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBoM3Z0YTRvcENCU0ZKVFIwenhySzUweDRWaXpMS1R2NE81Zzk1NjhSX1FLOFNzQS1JbVBWZ0NKUlFpSHZSOGs4N202VzJnQl94dDQyNWNMU04?oc=5",
-      "published": "Wed, 16 Dec 2026 21:35:13 GMT",
-      "source": "뉴스1"
-    },
-    {
-      "title": "마이크론, 애플과 반도체 공동 개발...주가 8% 급등",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TN3lRU21KMkY5U19POGh6Q3dlVEpfaVE3MnRwWWoydGwtWjM2T2Rvd2FfeE5EMUxDWjQ1ZnhMMThvV1BWTDhuR04zR3RqQVlTU0dPaUlVS2RnNE9KWFQ0WUdwc1B5Qld6V3pDWkhlY00?oc=5",
-      "published": "Wed, 16 Dec 2026 22:57:36 GMT",
-      "source": "오피니언뉴스"
-    },
-    {
-      "title": "애플·마이크론, 11.5조원 메모리 동맹…美서 저전력 D램 생산",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1aSTkwWTlJOGdxRkoyTzViNE1JZlpiNU9KdzVtWllLLWRLbjB4UXBMNDRjdkpISzY4ZG94QnJQaHJmNU1Fb1JDYUhGZw?oc=5",
-      "published": "Wed, 16 Dec 2026 23:27:38 GMT",
-      "source": "아이뉴스24"
-    },
-    {
-      "title": "반도체주 랠리에 나스닥 1.48%↑…마이크론 7.9% 급등[뉴욕마감]",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wazR2QUxGME92Vlk5aHAycHFReU1EekdmYm5NczYtWlNSWXZ0YWl2cElPdW1UZ0tpcFRpSDNxTWdkN2dLV0NaM3FwRkMzczU1TXZPWlYtVThZdXJlNWow?oc=5",
-      "published": "Wed, 16 Dec 2026 21:42:42 GMT",
-      "source": "MTN 머니투데이방송"
-    },
-    {
-      "title": "마이크론, 애플 계약 훈풍에 7.9% 올라",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02SXFEY0JrX3cxcGNXa2dWVXFNQ0x5d01wekxsWXk1dTFUb1hTM3ZabGplcUlSR0ZDSC1oeDB6Smp1a1VnblN6Y1dLd01xTmgwRXBGUmhuRDhCUTdST2lkV3BwVjgwb3VlMnFTa2wzekbSAXRBVV95cUxPYWh4cDJtek16Qzc1cUxUOTMybjBacjlEYWlRYU1TenB6ZE5tbXBDb0VGUTl3XzVUS3hTQ3VQWm1wQlVTdmgxNk91cFAzWVlRdHBEZnV3cDU1WURWT21DMEw2ZnVzZkdWbW4zVjZoM0dkeV9CRA?oc=5",
-      "published": "Wed, 16 Dec 2026 21:34:27 GMT",
-      "source": "IT조선"
-    },
-    {
-      "title": "美 증시, 반도체주 반등에 나스닥 1.5%↑…마이크론·애플 85억달러 메모리 협력",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84UHJlMzdwSG1BUklhNENwR3V3QUxfV1hYV2o2UzV2VjNPTEJGV1NKR0xtSmhEMFplVGtoYWR4ckRSWHdRR042VmdHWkhNZHl3X2tUUVdpcm5vMDFjYl9OUk1SSmY?oc=5",
-      "published": "Wed, 16 Dec 2026 21:32:08 GMT",
-      "source": "디지털데일리"
-    },
-    {
-      "title": "미 재무, 저사양 반도체 중국 판매에 긍정적…“재투자하면 좋은 일”",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53LVgzSkN2ZTZ3djFBNkN1Uzlva1NlS0xHR2luYUpEMl9fRnI1eEkzSUt3OXJaTlVaRW42YUllcXNlalVEME5GX0J0WmdEbHdHMFZhbGNGVTA1WVE?oc=5",
-      "published": "Wed, 16 Dec 2026 23:46:00 GMT",
-      "source": "KBS 뉴스"
-    },
-    {
-      "title": "10일 국방반도체법 시행 맞춰 ‘국방반도체 기술자립’ 등 산업 발전방향 모색",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZaVYxU1hLUHZKTWdnbUV2bjA0dXBjRDV3RmVDcFNxeFlXUWFpb2N6TVk2Qjg5emZGOEs0dXI4T2pHaXV2di14dWx3Y2NPeE5P?oc=5",
-      "published": "Thu, 17 Dec 2026 01:27:20 GMT",
-      "source": "문화일보"
-    },
-    {
-      "title": "반도체 기술 유출 알린 한국인, 中서 징역 8년",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMS1HekdqYjI5aEprRnluOTBHM0xjeENpcF84ZmtSZ2w0dVNYWVRVOTNxRklnWU0xeXFhMnZWeTNjVTFlcC0wQjBZSzdOYW5SazdUMEtWd296U3FOOHRWQTBfOWRzcVBBMWZobXpGNG14OFdvelpGQ2tsSDFBd3UtNkRpc285NDdySHVtaE1iWEJzZ3VsR0tSN082MWVuQQ?oc=5",
-      "published": "Wed, 16 Dec 2026 14:41:00 GMT",
-      "source": "조선일보"
-    },
-    {
-      "title": "‘호남 속도전’ 외치면서 ‘반도체 탈피·한일 연대’ 꺼낸 최태원…‘2030 생존 전략’ 속내는?",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Kc1RKcmRXZWc5czRuemk4U2c4OU5xeVNyOVdFVTYtYWhWSzNOWDBodWxTQ082QzY3bEY4UnllVm5RdERaUHNTeDl5Mm9xYkk3RXROMnpxMXM1eVE?oc=5",
-      "published": "Thu, 17 Dec 2026 00:40:03 GMT",
-      "source": "에너지경제신문"
-    },
-    {
-      "title": "UBS 수석전략가 \"몇주 안에 반도체 재진입 기회 온다\"",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjQkxVZnNIc2JKVjBYUTJPSUNlcGpIakdiNEZjbWVMX0s0M1QtUWdxUXo5ZXBOYU5KbEZpVE91RnZ4SWhGZHJKdXhGMzlFenYwU1g1MzhuTWVPOTjSAWBBVV95cUxPTVR1enpQa0NLakdRWDQ5NlpTWFB4ZVlsUFJuTzFFZ2dQRnNnbFp4T25qWW5KenhQMXZVdlI4aVJHZXdMVzJTNlhXVHdVQzJhWjRJTFZQcVQwekpkQWZhUk8?oc=5",
-      "published": "Thu, 17 Dec 2026 00:39:35 GMT",
-      "source": "연합뉴스"
-    },
-    {
-      "title": "삼성전자, 미 텍사스 투자 최대 180조원…TSMC·애플-마이크론 반도체 경쟁 격화",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XbEUtUzdPaHNia3hrS0lBQTh2T1FXZGtKVkpzNDc4aVdkWW5qWFduel9pcU5LNnluSXlxYkJQRG5lanZJcUFBM2l1MEc3U1JsZ2RxVnNONlpHU3VIQjEwWDVLRGl0NjNIc0pVajdB?oc=5",
-      "published": "Wed, 16 Dec 2026 21:43:00 GMT",
-      "source": "아시아투데이"
-    },
-    {
-      "title": "특징주, 테크윙-HBM(고대역폭메모리) 테마 상승세에 3.79% ↑",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1lXy1jTTVTVmpTRC1jeVFUNmtJWVVQbllRRmktVThlc1hGdW5tVFFycFdja21BTDVMb1NwdFJKNFBEUTRieGJuUHJUZUluUVEydlE?oc=5",
-      "published": "Thu, 17 Dec 2026 00:06:54 GMT",
-      "source": "매일경제 마켓"
-    },
-    {
-      "title": "[아듀2026] 반도체 ‘분기 영업익 100조’ 시대…HBM 기술 패권전",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41NHU5V1kzdXJoYWRfZ3BYMFFtbTNpYWprY3VYUmhlenQxcTF2TlpLQVJnQV80VDY3cFpvV1dQTUktM0o3Q2JQNEZxc1djdEtRNHhldTV6TUo1OWNURUV3dnYzMlVfRkZnd3ZjYnhZM0LSAXRBVV95cUxQMUlYdGlQOEtBa1VBXzBXelhkekh6NmdkSnpNOUdDaXdHSGN5eU1NcFBqZDRPc3JhLVRnTXdnbG8zdURVSlRJNnprZ2NFbGpQdl85bk9rNXBPbUtURWVkdjdWOGJzUnlMcWlHb3RUdm1KU05Idw?oc=5",
-      "published": "Wed, 16 Dec 2026 21:30:00 GMT",
-      "source": "IT조선"
-    },
-    {
-      "title": "[김대호-진단] 애플-마이크론...반도체 메모리 동맹",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd1VXclhHYlhwcS1xMGNlTHJjT1UwS3JwNWlPWXRWRHZfQnJ3OGdrUG9OcGY1ZkdnSEVaNEszdURtUEpyUGVKWnFTN2RKUjh3OXlUOEZXRjBidENJaUgzdXNsOHZ2M284NjBzUWh4dFBQdTB5cElIQmFSMmg2TTE2Z2Z3cmM?oc=5",
-      "published": "Wed, 16 Dec 2026 23:33:33 GMT",
-      "source": "글로벌이코노믹"
-    },
-    {
-      "title": "“애플·마이크론 85억달러 계약에 반도체 들썩”…코스피 1.8% 상승, 5100선 탈환",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtZWVjcEZ2TGdfLW9xTWdIVkNIZVZYY0ROYzB1ekZWdXZzMjlQbXFjTFA0OEVydm91dW9BUkRTOXdLV1Z0UTQ5RmdNMk5xSlkwTjlHS3lYcE5WWFk5eHVrS0V0blQ?oc=5",
-      "published": "Thu, 17 Dec 2026 01:22:01 GMT",
-      "source": "디지털데일리"
-    },
-    {
-      "title": "뉴욕증시, AI 반도체주 강세에 일제히 상승…마이크론, '애플 계약 훈풍' 7.87%↑",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9oMUZ4MHBscDBBZHhxQVFIZ00xSEJMUExlWm1pc3B5Umd4M21HX1hkMXgweUVxUzJGZS0yMFRmU0FaRmdWYktYSVZ5cEZLRVhyVG1qUHhWazVvYXhjNDk0?oc=5",
-      "published": "Wed, 16 Dec 2026 22:50:00 GMT",
-      "source": "조세일보"
     }
   ],
   "manual": {
@@ -5338,7 +5338,7 @@
         "rel_ttm": null,
         "rel_fwd": null,
         "spot_premium_calc": null,
-        "soxx_close": 103.12,
+        "soxx_close": null,
         "implied_eps": null
       },
       {
@@ -5351,7 +5351,7 @@
         "rel_ttm": null,
         "rel_fwd": null,
         "spot_premium_calc": null,
-        "soxx_close": 102.09,
+        "soxx_close": null,
         "implied_eps": null
       },
       {
