@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-24T10:03:01+09:00",
-  "generated_at_utc": "2026-12-24T01:03:01+00:00",
+  "generated_at": "2026-12-25T09:59:56+09:00",
+  "generated_at_utc": "2026-12-25T00:59:56+00:00",
   "prices": {
     "005930.KS": {
       "label": "삼성전자",
       "unit": "KRW",
-      "close": 182700.0,
+      "close": 183700.0,
       "prev_close": 180800.0,
-      "chg_pct": 1.05,
+      "chg_pct": 1.6,
       "date": "2026-12-24",
       "source": "Yahoo",
       "history": [
@@ -1049,16 +1049,16 @@
         },
         {
           "d": "2026-12-24",
-          "c": 182700.0
+          "c": 183700.0
         }
       ]
     },
     "000660.KS": {
       "label": "SK하이닉스",
       "unit": "KRW",
-      "close": 1184500.0,
+      "close": 1178000.0,
       "prev_close": 1177000.0,
-      "chg_pct": 0.64,
+      "chg_pct": 0.08,
       "date": "2026-12-24",
       "source": "Yahoo",
       "history": [
@@ -2100,27 +2100,19 @@
         },
         {
           "d": "2026-12-24",
-          "c": 1184500.0
+          "c": 1178000.0
         }
       ]
     },
     "MU": {
       "label": "마이크론",
       "unit": "USD",
-      "close": 773.92,
-      "prev_close": 800.0,
-      "chg_pct": -3.26,
-      "date": "2026-12-22",
+      "close": 760.19,
+      "prev_close": 771.03,
+      "chg_pct": -1.41,
+      "date": "2026-12-24",
       "source": "Yahoo",
       "history": [
-        {
-          "d": "2025-12-10",
-          "c": 263.71
-        },
-        {
-          "d": "2025-12-11",
-          "c": 258.46
-        },
         {
           "d": "2025-12-12",
           "c": 241.14
@@ -3152,26 +3144,26 @@
         {
           "d": "2026-12-22",
           "c": 773.92
+        },
+        {
+          "d": "2026-12-23",
+          "c": 771.03
+        },
+        {
+          "d": "2026-12-24",
+          "c": 760.19
         }
       ]
     },
     "SOXX": {
       "label": "SOXX",
       "unit": "USD",
-      "close": 140.61,
-      "prev_close": 147.52,
-      "chg_pct": -4.68,
-      "date": "2026-12-22",
+      "close": 141.76,
+      "prev_close": 143.13,
+      "chg_pct": -0.96,
+      "date": "2026-12-24",
       "source": "Yahoo",
       "history": [
-        {
-          "d": "2025-12-10",
-          "c": 105.44
-        },
-        {
-          "d": "2025-12-11",
-          "c": 104.84
-        },
         {
           "d": "2025-12-12",
           "c": 99.83
@@ -4203,6 +4195,14 @@
         {
           "d": "2026-12-22",
           "c": 140.61
+        },
+        {
+          "d": "2026-12-23",
+          "c": 143.13
+        },
+        {
+          "d": "2026-12-24",
+          "c": 141.76
         }
       ]
     }
@@ -4661,244 +4661,244 @@
   },
   "news": [
     {
-      "title": "Prediction: This Is What a $1,000 Investment in Micron Stock Will Be Worth by 2028",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbFZKVmtLRkFPWTh5Q0pGdHhhUTl2c3ZrSnZubXdlVmZHT2haUUdfaEhnTy0xVUtDalFYdWxNY1hhT2NDazZRNldaeXh3c1RRVVIwWVk1NUI5bVhsRlh6Rm5GcDVaMEpjeWJ4TzJPYjV4NVdTVEtLTTh2eV9OTFctM0tCd2liUlE0anhJenlJT1lWbGcycXRUQkF0TWFhQ2psblExczVBMGdWdVVhdTQwRHVUb0hxdVdqWThuUVp1TFNZX1Qt?oc=5",
-      "published": "Wed, 23 Dec 2026 20:15:02 GMT",
-      "source": "The Motley Fool"
+      "title": "삼성-SK, 日 업체와 특허도 공유한다…깊어지는 반도체 기술 동맹",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kZGhKa0IyV0lIQ0toSmFyeFVNLWRMbnV4ckpTbWJKRUt2bGp3aEM3SWlVV0ZSMmREZFB0QkZqbzk4VkhnSURfNG1VczRUZS1UT0p5cHhNMUJCdw?oc=5",
+      "published": "Thu, 24 Dec 2026 07:59:54 GMT",
+      "source": "한국경제"
     },
     {
-      "title": "Micron Stock Isn’t Immune to a U.S.-China Trade War. Here’s Why.",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWlN1TVBFZ1J2WUZnS1lxRzBXNmFmWnlicG9sUGpFQ01CVS1Lc2RWNlF1cW02bFlPYmFWUlVZRkxieFNsdl9pNW04YTlqMWpZQ2pMRS0xSGJfNGlMRDB6clEwbDhDa2Z1LXZMV0o2eW5fb3FjUmlCUW9yUlZfLW10aVpn?oc=5",
-      "published": "Wed, 23 Dec 2026 15:03:00 GMT",
-      "source": "Barron's"
+      "title": "뇌 해마 닮은 AI 반도체…칩 안에서 학습하고 길 찾는다",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80NjRfRmJEdl9EdUY1b2NSNHB6VkVrZFRTNi1Jc0ZpUXhtNmhfaFJGQ295TlFHZnY2d0tDTTUxM0traEhsYjNTamdsenRxZkx4d3ppSg?oc=5",
+      "published": "Thu, 24 Dec 2026 23:00:00 GMT",
+      "source": "DongA Science"
     },
     {
-      "title": "Chinese semiconductor body calls for countermeasures against US action",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU1NCcTJuYTRiOHBiaWUwQjVwYkFSbEFLQzQ0OXhLQXhFR2drV2xpeW9LMmdMQ3FfVmx6TWhnMEZteFNYSXltM2MzMUxjbm1sTXhidHhyM05fbHllWE9FU0Y3eE8xX3BpWVhWSm5WT0JnNmRpbFJCMHVGTlRDd3hLR0w5OElfZXk4NjRha0ZVQ0wtbW1sUmtyYThELVZNaXVtUkxNLTd2TGdsMDVfWXR0eVI5ajM?oc=5",
-      "published": "Tue, 22 Dec 2026 14:19:43 GMT",
-      "source": "Reuters"
+      "title": "SK하이닉스, 美웨스트라피엣 HBM 공장 대기질 허가 초안 공개",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YOHRHUk9uOEE2MXVoWG05QWRwSGNGTVNXREpCSUJqZVdtXzJDeUZpb1RjREVtQkRLRW8yaVdva1RGMjFrLXdBLXl4bExaMno4N2s2RDh1ckV5XzB1TUhyUXJlaw?oc=5",
+      "published": "Thu, 24 Dec 2026 23:01:02 GMT",
+      "source": "더구루"
     },
     {
-      "title": "Abbott Grants Millions to Semiconductor Manufacturers in December",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT0lyc1VMZ0poUnhNN2h5cjc2ZzBMMjBqcGxoMExEblNKRWxaamFqVnhUNHE1M1FzN1hfbW9CcnhOWHk3RHg0R2VsbW05a3pJQmYxbnkzSmpCUGIzdWpMSEdKbkVjd2ZnWkJyZkdQNmNMTEpMVFBNcHg2VFlaa3lCd3BreGp6a1BTdHMwem9aWGI0Y1EweVRrLTBwSjhqUDln?oc=5",
-      "published": "Wed, 23 Dec 2026 19:13:48 GMT",
-      "source": "Texas Scorecard"
+      "title": "트럼프 \"대중국 반도체 수출통제법 서명할 것\"",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE14VzdvcklGUU1pZWY4QnRXbS1jVHNNU3hvNE5wbm1KRlNIZ3pfLWhPYm9iMTd6YlNyMUhSU1RSdHpocjU3ZTNHUVd3U25SMV9yTlhiTDFGUm0tQnNQVEVoc205VHFhXy1xVFQySVN0SE5md1liOWk4S3NLQdIBe0FVX3lxTE8tTW9CRmpwbUdKdDIteEkyUi1YZzNpMkhKSVMyRVdSVEFFZ1BnMGI1UkVpTTdqMVZfaTg5QVFaWlNQS1pSUE5DWHFqYXdsSkd6bkhfMWFLdVJWdVZMRGFjTVJjQTJrdTUwalB6SzFSSk5Td3B5UldWV2p5dw?oc=5",
+      "published": "Thu, 24 Dec 2026 22:19:48 GMT",
+      "source": "MBC 뉴스"
     },
     {
-      "title": "Semiconductor valuations tumble below S&P 500 as Micron tops low P/E list (SMH)",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeTQtU25ncmNlOXB3MHZDdG5FQzZyaWI0WjJwZEtkSUtERy1wZWpqcWZrZDJHUVRVMTBJc3NqR3lzcEN2YkpRYUt2QkhyQ3M2NnhmRGVXaTRjNzNqMHBxSUhoLVY3bzNwQy1abU9NWW4wTnVXS2cxZmJONU9yVzBBUmh1ME5EQUVhRFU3Q0NWQ1FWRFlMZzMwNXpGZHZrdXBNaWdpUVlreFlXVU41?oc=5",
-      "published": "Wed, 23 Dec 2026 18:45:21 GMT",
-      "source": "Seeking Alpha"
+      "title": "“대규모 무역전쟁” 우려하더니…트럼프, 반도체 수출금지법 서명?",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5kT2JBd0U3RVN2RXdTeS11VlBTWUNjaHlJc3d6RDFsOWZBdW92anRoTGlXV2pVV2Zsb3NDOVNuTGUwUTNLblNEYmxERE4tNkpXWG1DRmlUb0dRakJlVXY4WGh3?oc=5",
+      "published": "Fri, 25 Dec 2026 00:47:03 GMT",
+      "source": "에너지경제신문"
     },
     {
-      "title": "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZEwxR3p2MFdZeXhnamRwSWRnejBoRFo4a19VcnhCVDNnQzh4RERuVncxa2lrT1dKN1pQVnhhZlAxT2dhUncwY2VlVmZfdmNCbFozaDdyVzM4UmMtanJhUXhlM1JjdWNkRDh5aFdhRE5aelprSkxLR2JCUnFhU29xUFlPdXd4djljemRYTEpGSFpiMHp6S0hya29jaG1aSklLZXczcU5kZHo?oc=5",
-      "published": "Wed, 23 Dec 2026 23:44:38 GMT",
-      "source": "Bloomberg.com"
+      "title": "마이크론 추격에 삼성·SK 증설 속도전…AI 메모리 주도권 주목",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15VV8zcS1VQjM5dERpNHJPd0FpT3pHVWZWZUJLekVoakh2MjVRWUk0WWZhakRDUkY0TlJydlVQLVlCSGMxM1J1VEtULVFkN1pGVFM2WW9qQWpMbzNuYW5tTDBCSG9wQQ?oc=5",
+      "published": "Fri, 25 Dec 2026 00:00:00 GMT",
+      "source": "PRESS9"
     },
     {
-      "title": "Prediction: This Is What a $1,000 Investment in Micron Stock Will Be Worth by 2028",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOERHRmVmQlBBbno5c3BaT2dMR1p6NjhrclNSVGxoY1RSbEE4azlxVjVCdjdpY1NmZDduUWVKMGl3VFVuNnp3ZlRZRjVNQ0JQRXFZeUhlZVNSZjdZWk5iQ0ZHS2NPdVJkWDVZZjdsLTN5SGJsSHU0eEk2UjhWcVE0UEtzVi1zUmJNZl92Y0dCZ1ZMTHRzVkYxellLcTVGX25p?oc=5",
-      "published": "Wed, 23 Dec 2026 20:35:02 GMT",
-      "source": "Yahoo Finance"
+      "title": "트럼프 “반도체 수출통제법 서명할 것”…中 “단호히 대응”",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDZnZ4SXg2VmtHYkoxb2UteU5KMklMVm5JSlFRS05BNk5uUlBlQlhfRXZkNHhOZ2lWM2VYUWtuTjAwc2VnWXRuT1gwYlMxZ25kdnA3MDhweHVOZVlzT1h3c2pQeEZyTDBSUWJJNldXa2xDckHSAWZBVV95cUxNbUpMVGFqc3N2NENlSWgzQzZOTGNZSmdxbUJSYXdWQzA5R2xyLVdYajhEakp1UWZFMDZjWTBtQjhmb1FJaEhBaG1xYmhwZXQ3elRQX01KcmhDUnVxZXhPVl9RZ2pxTnc?oc=5",
+      "published": "Thu, 24 Dec 2026 23:29:00 GMT",
+      "source": "동아일보"
     },
     {
-      "title": "U.S. chip control bill sparks global backlash, semiconductor sell-off",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeUlKRFU4Q2d4RHZQaW1xV3ZHNWIzM3pwVkZBRUhrcHBBbllma1Y3ZktfdVZIZnJ6NkFGa2M1X0owUFFRMVZMX2NEVS1FaDNOdHh4bEUzRENzRU9UQl9wdzhUbFhaaEJMdHY5ZUhGMzJXV21TeC1WdGVKejFYcG9LdHdlSjlYZ0JuMnFqcVZmNE12ejdTeFJsY3NCeFdBVTjSAaQBQVVfeXFMTmdvUzZjSnZLaG1Ndnd3QmNNay1xNllaeEs2bXN0SGh1ZktaWFpfbkNPTXFQMWZCN3FYOGYzd2xINjZxRkV5cjdRREdhQW5oSmpGWERqXzlJX0lmU2NMZXFobXAxc0xDdTd0OC1xMUFiNVhseUFUb1MzZzJKa0RBZE84T3Nld19nMVp2TUhQM0VSOGE3eXR4SW8zV3BYam85UWcxUFQ?oc=5",
-      "published": "Wed, 23 Dec 2026 22:50:57 GMT",
-      "source": "upi"
+      "title": "트럼프, \"대중 반도체 수출통제법 서명할 것\"…中 “단호히 대응”",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mNmUwTklYU0k4WmlQOTRoTndxWFdEWkluZ1lScnNqYzUtSmY1bDJnVndWRjVnTjVzSVlnaTc0alBDbHhtaFkwNW1OMUJramR3Uk9ucUNRTlFQbk4tUEpDWlF4dlAxR0RRX01v?oc=5",
+      "published": "Thu, 24 Dec 2026 22:58:45 GMT",
+      "source": "SPN 서울평양뉴스"
     },
     {
-      "title": "Jeep-maker price hike sends big signal to Micron, SanDisk stocks",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLTgtdUpEVEhibDVsdWp5aFpWWWhIanA3NGxoOWZnTzdFUXA2N3Z5MFNrdWJjcElBY08zWXBlR3dteG4tbFJxN3dCOWo1eXcwRmdodGdLcnRIc3hRdlgybzNBb093QXRHZmlrV2d4V1VmbE9PbTQ3ZUw2a3hVaExBd2ZCOHhYb05hT2lpU1pyc3dKTEtMTExHQV9OcHd4ZnNOWTVKYmYxSFF3Zw?oc=5",
-      "published": "Wed, 23 Dec 2026 22:03:00 GMT",
-      "source": "TheStreet"
+      "title": "반도체 막는 美 ·희토류 쥔 中…미중 패권 향배는?",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wQS0yVXJMOF9IU3RkTHc4ZHdUV0pURzc4WFViWkR0TkF6b3JfY2MwSE5iczBuaXJMUmNjdTFtVzE5cVBUU3MxLVVhaV9WQ1ZGYlVzRXlsbDUxcEZhT1pnRTdxNHVLYW8?oc=5",
+      "published": "Fri, 25 Dec 2026 00:15:00 GMT",
+      "source": "연합뉴스TV"
     },
     {
-      "title": "Nvidia, Broadcom, and Micron Are Each Down Big From Their Highs. Here's the One I'd Buy for 2027.",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOWs0aTl6XzhZTm5fZ0RtZWFrdTE3RG9GLXFoMDgwT3VkVDRZRmRhSXc5SVNETXhnQURyTWVxaURSN0RZZVJDa0I3Q3RDV0ZPbzhiXzZFRnNPbzNMek1LY3VQMGlXM1d3ZVhnSjNMUFZjdVViZklYdTdhWDBFSlZGRmh1T3k3MXE2d2I0aGRDbkxlLVAyQWNqT190U3ZGd0dCVjJwcTlnLUhZYXVUZU9r?oc=5",
-      "published": "Wed, 23 Dec 2026 19:03:00 GMT",
-      "source": "Nasdaq"
+      "title": "'엔비디아 스캔들' 이후...미 의회, AI 반도체 수출 규제 법안 통과",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RVDhGWmRxYV9nYWxJbVJaTG5WeHpYaVBlbEJtTTFQU1cwZmF2RWloX1pvVW5iMUhzZHZLbmRFYUp0d3JzbUxaOWRyX0RNUUtTN0dNeGRadFktdVg2YUHSAWNBVV95cUxPQ0tnTm5EemRFUjVsMTZpWVNXUk81WXM2R3pNVGtqQkEyQ0J1ZlFaaE5fRm1aMnpQeXczdzlXTktscVVYS1JDQ2xQZzl6RExRSTFGZVBSS1JoTDRJcnh0ZHJoY2c?oc=5",
+      "published": "Tue, 22 Dec 2026 03:06:18 GMT",
+      "source": "BBC"
     },
     {
-      "title": "Inside Business Matters: Micron, ShoppingTown, Inner Harbor, more",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNDZIeC00QnNUMWxTeTFSQl80dEQzQmFRSGtwUkVSMjkxQTZra2FBdnhKNEwtMlZQMTRaLXhKYk4wRUFlYzY0ZXl1NnYwSzhKLUJmU0pOTDczSS1SSmxnQ2RJX1JTdmdFcUhJZ1BWTEhNSVk4Vkw4bVBoNGUyd3BlZWJXeDI3eFV3TnpyTFZhZWUtUGF5VzMxUWo5VVlyamhOQV81S1h2aERfTzdO?oc=5",
-      "published": "Wed, 23 Dec 2026 13:00:00 GMT",
-      "source": "Syracuse.com"
+      "title": "마이크론, 역대급 실적에도 주가 내리막…5거래일 새 11.59% 하락",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NN1RLNktQOFhUZTlrYjlnR2JSaGlveWYzWkdQamQydmhkRWRXS3c0VURqbXY0UWR6bE9MZndySmJSc1ZrRTdoSHplVkhLYy1sYzZiRHNnbnpLN1A2ZE1rTkJJZ1E0cGs?oc=5",
+      "published": "Thu, 24 Dec 2026 21:25:32 GMT",
+      "source": "제민일보"
     },
     {
-      "title": "Micron at $775: Why HBM4 Pricing Points to $1,200",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMElVcS1EdjJ6WkU4Nzc1SURZZWxLVFdseHd1b2VUbGg3Zk5fMkluOXdoVGhLSlBhc2FBcFNCTmczZzM0MUJvdzBhd0tkVUVEXzRDNUVtWE44N1R6QmFGYnRBemRkT3U2T3FHRzhmcjZ2Z3cwY1h0bEt3X2F3TzdjUVJ5MndJT1JjWno3dkZSd3g2UDA?oc=5",
-      "published": "Wed, 23 Dec 2026 12:03:00 GMT",
-      "source": "24/7 Wall St."
+      "title": "트럼프 \"반도체 수출 통제 법안, 거부권 행사 안 하고 서명할 것\"",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOT1o2TUdjR0tmbmNBaFBVemttcU1rVzhIRUxkZmxZT3dERWV6dl9OUXl1eW41R2ZNUlBQNnlYanNMUm1UallUakFsVV9WOU82UVFqMlBTalpCZ2hSbm93TkJZTFFBTm9sb0U4STMxWlctRDBMSUl3Vm45MUxLWHo1LURVZlI?oc=5",
+      "published": "Thu, 24 Dec 2026 20:39:00 GMT",
+      "source": "조선일보"
     },
     {
-      "title": "SK Hynix, Micron, or Sandisk: Which Is the Cheapest Memory Stock?",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRkJMM2NEalE2MnZiMTIydXlUYk1EdVZKa1dqMjZKRnFCOFR3enB1RmF6c1dpLWFMV2lrVEpHbk10VXVKOHpXdlJYVXp5dHBUM1hmaUhMdEszYWtQXy1UcmZ6b0N6dGRYUUFOaGtkb1lPaGNEUG9LN1QzZ1E1R181ZE1PcGhybUtsTHhNSktqYmZjQnlyOUVtOWlWMGRuSnJDaUg5TlhyTQ?oc=5",
-      "published": "Wed, 23 Dec 2026 23:20:02 GMT",
-      "source": "The Motley Fool"
+      "title": "반도체 성능 개선 맡겼더니 '결혼식' 열고 '딸' 낳은 AI 에이전트",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBady0xN0lSTTh3LWhhdUVlY2ZidXpnR1NTN1hyMWs4RXFpWnE0aTVDN0ltN2ZBYV85a2R1SXpoSnVPX19HY1NyNFlTUzc4VnhEZHRudQ?oc=5",
+      "published": "Thu, 24 Dec 2026 23:00:00 GMT",
+      "source": "DongA Science"
     },
     {
-      "title": "SK Hynix, Micron, or Sandisk: Which Is the Cheapest Memory Stock?",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxON0tCTWhYXzItTndaUU9xYUJlaTdIdU1rdV9HZUhtWWNUcFZxS180Vzlvcm80Z00yTmJ3WEl6VUMtRnZMcFM1UlBqQ1hEWnpGYWtmWm8xb0FkNWNoVVJyeU5VamwzNW13TTgzZmRNWldyaXdwUVhZdldsV0dzbEJhUlFQaV9OdjRLdkQzUDFoR2Y5NVRHaHhMWWV1SXhxQQ?oc=5",
-      "published": "Wed, 23 Dec 2026 23:40:02 GMT",
-      "source": "Yahoo Finance"
+      "title": "반도체가 끌어올린 건설공사 계약액…3분기 77조원 돌파, 전년比 28.4%↑",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9pdDVUVWdkVmdUT3F0bDAwNlhwVjZoOEpNUmJLZVlSbnBKNTlHUkJ3bE4xS25VR0YyZGdPQWNiY205a0JZLWkxTGNYdWg2bkJvYmlaRENaLVQxenJnd1VaRkQ4WQ?oc=5",
+      "published": "Fri, 25 Dec 2026 00:00:00 GMT",
+      "source": "에너지경제신문"
     },
     {
-      "title": "3 Reasons Micron Stock Hasn’t Peaked Yet",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBwNkhFUTBtTWJQYjRNVlZuMjlHekhJSWRXdV9fdVJGN0VNNWR1ck1BTUVqZk80UUxVSDBVR3cwRnl4Ui12bUlVQUllV0JMZW1tbVNoUDhqaDFrYUt2UmI4anZ1Ny1BTDhQMjR4MWdvSURHSEhyMUktWkVkaTdaQQ?oc=5",
-      "published": "Mon, 21 Dec 2026 18:14:00 GMT",
-      "source": "Barron's"
+      "title": "삼성·SK하이닉스도 긴장…반도체 가스조절기가 뭐길래",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LaWVMSlZuc0FDN0s4UzVpSVFWT3I1RFg5dHgxRjMwV3hWYlZ1VTdacTVUeF9OX0Y3NlBDdTlsZ0FYeW5DcFBsR3lsSWQxLUcyak5LelRERzdkQQ?oc=5",
+      "published": "Tue, 22 Dec 2026 22:00:04 GMT",
+      "source": "한국경제"
     },
     {
-      "title": "SA Asks: Is Micron a buy, sell or hold right now? (MU)",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVHRyVWk0MllEcXVRek54YmJJYm5Ta0o4R1VROXA1U2U2QmdDUkNUT0RPNlRzeHNLUEFSQU12b0MtX3o4RWN6NVN0VnVzNVhpZ21zMUhRLWtseHAwQUptNFdzeG5uVzA4aDVsTW5DdDYyS0ZJTldYT0Z6MFZONnBMXzhtT2wzcVdFTHdvYg?oc=5",
-      "published": "Wed, 23 Dec 2026 18:14:37 GMT",
-      "source": "Seeking Alpha"
+      "title": "뼈·치아 만들듯 반도체 소재 성장시키는 '인공 단백질'",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1EZFRLd2ZzU1RGVXgxQktTLVNyOE1MSzM3NW80d1Bodzg1UzdDU0ptMTBPSURqWEJzeU4wOEh5MHBHNTd1dEowQUMtcHVTak4xTjZsUA?oc=5",
+      "published": "Thu, 24 Dec 2026 23:00:00 GMT",
+      "source": "DongA Science"
     },
     {
-      "title": "Prediction: Here's the Micron Stock Price I Expect at the End of 2028",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZDl4Z1NINmxmaW5DUWFmYS1iTlNKT0N4bnZjZ0VtYmd5ZUxxUHdzVHo1VVpSa3B5QkJSbF9saU9KZm44YWpzanJlOTNVdFV0VS11VWx4aW5WZjhoOFduN0VDbUFwU1BwYlYzQUJOeW1DX1l3UkhRZHhNTzZIeHBHYXNnalg3MXFVUWRORTJKSkdkRU5hV2RIQlpTOG8zSGV2b1MtUFpvV1RDWUhtMnFyXw?oc=5",
-      "published": "Thu, 24 Dec 2026 00:23:00 GMT",
-      "source": "The Motley Fool"
+      "title": "반도체 비상했지만, 자동차·배터리·석유화학은 주춤…주요 그룹 ‘2026 성적표’",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Xc0hIWDRpNEFwX3RqZk5yZEp4VTVhdkpLdWQyQUstNUR0QWNCUGZQeGJsVGdDSVc4cVNrMDRfU2xTX0tuTWpLZmRvaVJfX2tNem9iYmgya0I2amM?oc=5",
+      "published": "Thu, 24 Dec 2026 21:00:00 GMT",
+      "source": "에너지경제신문"
     },
     {
-      "title": "Prediction: Here's the Micron Stock Price I Expect at the End of 2028",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMm9aeEtjY0V2a3FsVEY1WGw4bTVZaUdyMllXZ2VNSGROMVZuRndQeEZoWDdQWnlvMmFTYVpfeDhwem8tVmQ4WDd5Mk93WXp2VHpiM2J4eWt1R0RjUmZiWkZaUTZtWXdTVkxOUkxrcUZWZ2ZFMHI4ZFU2clpYcUYydkN2RVprd0lEVGlyOTVub3l4a1JiZ29wcnkta01sWTB2emc?oc=5",
-      "published": "Thu, 24 Dec 2026 00:43:00 GMT",
-      "source": "Yahoo Finance"
+      "title": "삼성전자는 팔고 SK하이닉스는 샀다…반도체 투톱 경영진의 엇갈린 선택",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3ZVBsdno2dXhHVzRGeFFHSDcwaW8zNlBZMFNhekU2eVZZN0R4WU5TSXBwSmZmTUNlRXBQVmtQTUZEcENYc1NsY0Q4TF9MYzVxcDZ2QXBVdlE3UQ?oc=5",
+      "published": "Fri, 25 Dec 2026 00:04:02 GMT",
+      "source": "한국경제"
     },
     {
-      "title": "A $500 Investment in Micron Could Be Worth This Much by the End of 2027",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRUV2Vkw3ME9ILXhsWXNTdVhiRU9yLVJnajJ5aU8wa2JSV19OR2oxT1dmSENOTUNMQUFwYUNiOUZkNkk1SG9ubUR6S3pBWDQzNjdzd3o5LTRBa2xwQXhZbmhxaFRNdFRaV1J4M1R3N2tfZGN4aFBabkNPdGpmWkFFWERyU2RyNjZCZy1wXzV0NGdYNnpXRXNmd3o2QzlReDhVRFF3QlFWc3V1YktCVWxxRVNPcXJoQUU?oc=5",
-      "published": "Wed, 23 Dec 2026 17:33:01 GMT",
-      "source": "The Motley Fool"
+      "title": "트럼프 \"수출통제법 서명\"…반도체 주춤했지만, 산타 랠리는 지속 [김현석의 월스트리트나우]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QUHQ1WUpocUNmNW96M1pRRmhFdzJPS0Z6QlU3RlBldTdCSG5acVc1RTVmTXUwMTRScnU2VU9PLUVCTXFRWkdPZWdmZ2IwdFpWdV9HS0gwUWEyZw?oc=5",
+      "published": "Thu, 24 Dec 2026 22:41:21 GMT",
+      "source": "한국경제"
     },
     {
-      "title": "Micron Technology (MU) After The House Passed New AI Chip Export Controls",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNDJiQ212eVBxei1nOUY4cWhpR0Y1V1liNjFOWF9Ha3VEVUZpNlRVa0E1MTdXVFdwR3pybXNIYmllRXJKWnZQTXVRWDRtcGotcjYyc09ReGhEUTlFOENJTmVGbm93Z1lzSWNiQ244MGxvbU5peEdBN0k5TzJGbXJiZXR3eGJzZ25EaXk4ZjFrODBxLW1uSm1ULUJYV2pSUQ?oc=5",
-      "published": "Wed, 23 Dec 2026 01:10:00 GMT",
-      "source": "Yahoo Finance"
+      "title": "“1년간 월세 안 받겠다”…반도체 기대에도 상권 침체 가속화",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BcnRENHFkeUplWjM2Tm9sUVVmeDRFb0xZczN3R2lfdF96RXZiYWdzQnBnMEV5Z0xSRnJMbjVZd1R2UFhybkJvZDEtaUdaQ29ldVhfNDRVaWwwbWs?oc=5",
+      "published": "Thu, 24 Dec 2026 23:15:00 GMT",
+      "source": "KBS 뉴스"
     },
     {
-      "title": "Micron’s Chinese Rival Is Worth $376 Billion, Even Nearly 40% Below Its High",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaGl6eGNtM2J2REttQWdLYi1mZ2dQdWpSRUxuYTZBbF8yeW55SVNXMk1SemcyN2ZxVGtTRXFscVVIOXhfSGFueTlQeVhTV21vX2ZPMTlaMFVPMDlPV09qcDd4VFR4N19RNjk2QWhZUjhxUlNMSDdCWF9Yd2t4em9fdjRsSGQwMC1WdGlNQTNfNWpnT29KVW1uTHg1SQ?oc=5",
-      "published": "Wed, 23 Dec 2026 13:03:18 GMT",
-      "source": "Yahoo Finance"
+      "title": "SK하이닉스 ”AI 생태계 키운다“…13.4조원 AI·반도체 펀드에 출자",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvUXRTREhtYTBPd1VzSVBLY3VBVG1sSFFhY1Jpcndza0d3MGlITmJQWTY3NnlqOGFYYXlvRkdVeVJmUlZEVnd1ck1xNm9fNTd3RmVaQQ?oc=5",
+      "published": "Thu, 24 Dec 2026 05:49:00 GMT",
+      "source": "JTBC"
     },
     {
-      "title": "Bechtel is holding another job fair to hire Micron construction workers for Upstate NY fab",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZXdmRkRSR0Ffcnk2bWpQWDlqdDlHU3VKZEJJV2xzTERJcUJrdHBzSVJhVlRzNXpsd1R6aWRJcTVENUxTYWY0RndyLTc2a1RtM1MxOHNwX2FhelJLb2hqdWQzVmdkS1lHazNrVFlGZE9rck1YQS01RF9zRDBFd3RnenV1LW0wcWd6VVFMWTVTMU1uZnZoOTdVRTNOdU5wV2pCbTgwWjdwWV96NVppV2xhR0VsZTAzZ2s?oc=5",
-      "published": "Wed, 23 Dec 2026 16:44:00 GMT",
-      "source": "Syracuse.com"
+      "title": "용인 SK하이닉스 반도체클러스터 공사현장서 끼임 사고",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zY1M4WlNHUWxUR0VBa2RzMnBUZE9ubThubkNzcWpUWmJxNWRsVmQyaG9JektvdGJBV1hzOFBKMERJOEVoaFlPVHJqY1BqVVJZc0dHdWFZcExJckXSAWBBVV95cUxQME55ZjZOLWo3dUV1ZmtoQmZWNkxvdllkLWZ1RzB1TUJvSHhUTmFLZVZGT3BxZ28wU0s4dTZobEhTZXpFZlJLUzVBaVQ2d3c2c21rLV9EWXFjTkVDcDhWYUk?oc=5",
+      "published": "Wed, 23 Dec 2026 05:22:13 GMT",
+      "source": "연합뉴스"
     },
     {
-      "title": "Semiconductor rally needed to sustain 2026 market gains: Evercore's Emanuel",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYUtVTFhwN1M3VkFRUk9yOWpKSTVPRV9IYzhveDZDV1dJeDRZOGw3WG0tY1ZsX2hzM0FqMl9sUlp0ZGNjOU1oaThwSVhPVGxiQzhiTHdnZUZZUFpLT2ZweG5GZnBYT2VrLW9RcHFLbGhQdWVTX2UxWFJZdzFkOVdBWDlLNnFSR0l1U3BiZkIzVzRyYVVUU1VJZ2tUTDNlTmxYdy1kZ1dTU0tTdzExek5jZjZnbC14a3c?oc=5",
-      "published": "Wed, 23 Dec 2026 15:34:37 GMT",
-      "source": "CNBC"
+      "title": "[경제 PICK] 젠슨 황의 최대 고객 된 머스크…내년 엔비디아 반도체만 334조원어치 산다?",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDZDNmU1lsX0lLNEpJWmFlOVQzN1VkdURVX01UWXNHWVBlb3FsbWhVWFdEelBKR1NrTnpZX2cteHV2cXB0WVlWWHV0YkpsZ2RURzcyZWZOMHdKQlBoX2R6Y2VscmREdXZxWkhSdTln?oc=5",
+      "published": "Thu, 24 Dec 2026 23:30:00 GMT",
+      "source": "데일리25"
     },
     {
-      "title": "2026 Outperformer: Micron Technology (MU) Rockets 170% YTD",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS0NiOExlUGFlMnpuclRUWXlNclNkQnV6RVJpMkdPaVIxZGVwTmt3MzkweEMwemFlZ3hYOWNqTDA0RHREMFQxQkNEWE11UWNxR2Z6Q00zckNZOVk5TkRSUDI4dW5MTFZ1b1V3UU9EUHlPeEMzdUpUelN2QmZwcTFGT3FBbmVHN0diQjRmZTJDUmRmNWwwY0diclVOTVFUc2ZTZ1pOWlRR?oc=5",
-      "published": "Wed, 23 Dec 2026 21:23:58 GMT",
-      "source": "Yahoo Finance"
+      "title": "[단독] HBM에 20조+α…삼성, 물량 총공세",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wdlRSYm5sWVZyV19xRHB1cV9zN1MwQW04ejhldW5SRUJOM1F1YmpSRzVrS2tDeWRpcVV4cjFjZGZ5YjV4QnVXYlM4b282U2ZRdDhGcmFwaTF1Zw?oc=5",
+      "published": "Mon, 21 Dec 2026 08:51:15 GMT",
+      "source": "한국경제"
     },
     {
-      "title": "Micron: The Memory Rally Has More Fuel In 2027, Don't Miss Out (Rating Upgrade)",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVG5zZUYtMlJFTkdxcy1xTDN2VkZPTlUySHZ4N25mMmVCQ0hGdzlnQUVwYy1xdFNSMUF0Y1NOYThoYVdPX1hMRTd4YzNGT05ocThMLWM0ZGVaYzY3dUpHRVlYWW9PZUVCc1lqUWhsd29zSTlnOGpJa2Mwb3M3N293RzNRQmpfbVduSW1JcTA4UWR1MkxFY2xuLTFkVDdXTXd5S0otSXF0bHlDUENW?oc=5",
-      "published": "Wed, 23 Dec 2026 15:32:53 GMT",
-      "source": "Seeking Alpha"
+      "title": "피치, 한국 국가신용등급 'AA-'… AI·반도체 수출 높이 평가",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JeUpQRVZlMlpFNzZMQWN5VXNZS1lKS2ZOZU5pc1R1aFAyOFJleGJoV01ZWmZFRTNRbVhvR3BDdklaeHpCUF9CMC1jSHAzR2lzVVNDaDZBNW1ITzdWNEJKREZ3UjZtUWVM?oc=5",
+      "published": "Thu, 24 Dec 2026 22:49:25 GMT",
+      "source": "오늘의한국"
     },
     {
-      "title": "Prediction: Nvidia Stock Will Skyrocket in 2027 Thanks to This Incredible News From Micron CEO Sanjay Mehrotra",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcVkySkpNbDlaQzZ3dlBnaHFxU3pJekFMNm01VTFxS240cW82amZCT0pnbVJXYTBCN1lveHlyeWt4SWJIcVVPVFYtc2hlcEVlSlNwc0lrN0YxRkxtYUxJZGdKcVRVVTh4TENZTEFGd1RRWXJLSHRrZktBaGFmeUZlV1VjRjJjMng4T0ZBZlo4NkJSUVhpUXdwVzNtYWRyUmwtcmhCZEFUY0RKN3VuYTQtYWp2dy00ZW8?oc=5",
-      "published": "Wed, 23 Dec 2026 17:22:00 GMT",
-      "source": "Nasdaq"
+      "title": "주미 中대사관, 트럼프 '반도체법 서명' 표명에 경고 리트윗(상보)",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwRHBkRGYxRzFGaDZrcktPb2tjbTc3UFNVeVhENG83aEpwRUc0NkZ2UzBUcHNuQ0RzZDhETHpvckU5enRPM3k0WnBsZmxKeHBDdG93bEZDRmk3a3luVjl1NWZDQmhNZVZ2QVZiMkxzeVM?oc=5",
+      "published": "Thu, 24 Dec 2026 22:24:42 GMT",
+      "source": "연합인포맥스"
     },
     {
-      "title": "Is Micron Stock a Buy Right Now?",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OWTAtaXZjY2VfNzBYcWdCMnZtOGlYdUxia2lsR2dmNVNpWURYMmdCclVsTkt5TmRUYVRGQ0w3Y1h5ck5nSWZrT0c1TFQtM1diMzJPbnR6anowUmstUGhsbFdWTk5ldjNHZy04dw?oc=5",
-      "published": "Wed, 23 Dec 2026 07:20:00 GMT",
-      "source": "Nasdaq"
+      "title": "서울대, 40명 규모 반도체 계약학과 신설 추진…삼전닉스 취업 연계",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nOXVVX1VZZWhRWVFYZWZ5amIyQVg5RExWUjI3Tks4T0lZVFBLWTdPSEJIWHNGOHhWSnpDTTI0U3JiQm5aMi1wU0x5clF6amttLVl6bzlR?oc=5",
+      "published": "Thu, 24 Dec 2026 05:45:21 GMT",
+      "source": "중앙일보"
     },
     {
-      "title": "Nvidia vs. Micron: What Is the AI Stock You Want to Own in 2027 (and Beyond)?",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNDNlOGJZZHB3RW9fSDRNRG1sTzZtMWxhbEpxM0I4WW1OTlg5ZWxCX0o5SV96UkZoYzNJeXpvT1NxajdYUjNEb0hxZ2ZPcXNYUnpMRDBBVzVFX3ZXclRxRFVIWmFRc1BFTDdXNEdMZmhISE9uajEycHpBM1UtMzRzUlVfV3lYNzlUZHZsaXRTMWJKMVVXMWhXclliOWxQcldsd0ZmT1ZzTWRGVzE1eU9UN0Y3MGFuQQ?oc=5",
-      "published": "Wed, 23 Dec 2026 12:00:02 GMT",
-      "source": "The Motley Fool"
+      "title": "SK하이닉스 미국 ADR 124.43달러 마감…HBM 호황에도 나스닥서 2.40% 하락",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OM2JReF9sMGk3cXY4WGJDOHRkMUF5bW82Tzk5N0pXM3pLb2tjcUtJQmdjUmF2VWY3MTZtYnhMRE8tMU5YYkRYdWhoUGhfeGl3SUpYZlJVbnBZbE5pcEdvVG1jak91dHc?oc=5",
+      "published": "Thu, 24 Dec 2026 23:39:55 GMT",
+      "source": "제민일보"
     },
     {
-      "title": "Two Memory Cycles, One Verdict: Owning Micron or SanDisk Into Q2 2027",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMElZMHVCZG1zMHhHSG53TEFPVTdUejhydk9ENFBWdGJJaWhmTGExVWx2X241cmg3UTBQRG5JY1VVbkE5c2lnejNvTy1BZm40MlhnOVhoYzBEVXNaYm9RWXlEeFhfZXk5d1RKV05QeEpIcFVSVUdZZ2JZd0ZvVUJ0dGxsbGZfVzlmZ0NxVDNiRFc3UjItd2xYbENKRDNlRmc1cklhWi1RV0RpNlpVc09PUw?oc=5",
-      "published": "Wed, 23 Dec 2026 13:37:00 GMT",
-      "source": "24/7 Wall St."
+      "title": "트럼프, '대중 반도체 수출통제법안' 서명 시사…\"이행은 대통령 재량\"",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JeERIV21sUFFQaXlERkVSUWN1SEJGQzRjaHJzaXRrWGs5VGQyVGh2MWx5OEdKSWNqclhieDVBUkRKY3NFOFJKaHdaT2Q0OHRJQnlfMFdfVTVQZWEtRHFlRzhxX2ZmdERhTnFhZDlOOFo?oc=5",
+      "published": "Fri, 25 Dec 2026 00:19:32 GMT",
+      "source": "신아일보"
     },
     {
-      "title": "Is Micron Stock Cheap at Under $810? Here's What Its Valuation Says.",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcU9PMVlEWml3QVB0RWZVYTNsOFhCenExYUk3aUdDcWxtekFPVXFaTkFTdWpDODV5X09EbXJSQUwteVRvNDdial90OGhic1NyZlpKTzBMQlo1Y25DX2JveUVSVnprc1dPOVJSaFF6bkI0MWtsNXc1XzAyYlhnSFlhZ2VTM3c2LVNGNEtZYURXVElxNXpTSVJmOA?oc=5",
-      "published": "Wed, 23 Dec 2026 14:42:01 GMT",
-      "source": "Yahoo Finance"
+      "title": "중국, 트럼프 반도체 수출통제법 서명 예고에 강력 반발",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PUmNfNkpHMld2TDFBand6VENrVGZBSjd0NHJFeWk3dTZBWDR6Wko5U2xGd1VXTWlNNWpwSlF2XzFZY2NCQXI3UWZGVGdhamFFUmkxMGFCallkQdIBX0FVX3lxTE9MVlg0cHY2YmlQRUR1STlqV1luY09UQVM1SmkwT1FpeVRDZ0E2V1J2TkVDM21taWdobDdYclducFBaUXQ3WlhqZ0xKU1U1N29DZTQ2djR2VS05dUpPSk80?oc=5",
+      "published": "Thu, 24 Dec 2026 23:59:00 GMT",
+      "source": "경향신문"
     },
     {
-      "title": "Taiwan Semiconductor: The 'Silicon Central Bank' Correction; A Rare Entry Point (NYSE:TSM)",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOTItYUlEVlk2TGJHdTBpQXh5UUxkSXliRDdqVXVla3d4X3FJclBpX2lvbWpHM2paWGN2NGxQZ0JyazlGODNWQlF3SFFyNE5GbUJWcGtHVnhLSmx3eS1TdDdvM1hDb0p0VDBFcDNoX2htOUZMV1o4dGxzclBFaW5sLUhVOXZNb1hVMGk3UHFsUUM0X0s0MExxVGVFUW00aDZnTVllTkpQak5NSGkwbGFn?oc=5",
-      "published": "Wed, 23 Dec 2026 17:31:30 GMT",
-      "source": "Seeking Alpha"
+      "title": "日 증시, 美 AI 반도체 수출 규제 강화 우려 속 혼조",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TenQxb0ZKQWZuV0QzTmlxUXplTWJJaklNQ1pDdVJxemp0aVF2eDNxdE0yM2FWSkYzRWdCel9oU3lhRDQ4S2g5b2RiZldGNDZoWks3NzFvTWgyakxQWDNfZ2hnMDdLOGdYTDYtaTZESjIxdw?oc=5",
+      "published": "Fri, 25 Dec 2026 00:29:52 GMT",
+      "source": "KB Think"
     },
     {
-      "title": "Micron completes $200M equity investment in Wolfspeed; acquires 9.6% of outstanding shares",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaGZYbU9vY3dqT3p4RnVtYWhxbWhRR3p5aXVETk1EVHJOOUJKWlo1eG0xRmxrX2NUOXlaVjBNNmdDMWZ0QUkzLW1BSF93cUsxU2hUTTJVVHRUbHJPZ0FuRHhGdVdER0NGZFQ1ZjRpM1U3VV9CUHBSaW5uRTRmODJkRXhWYmlfQ3pkYjZwXzlBaFdBSXVETmduS0tmWVhZNkVRMlN1RnNWdERqbzFhRk9WV1ViR2h6Vlk1Undpd3diMTZjeS16?oc=5",
-      "published": "Wed, 23 Dec 2026 21:41:32 GMT",
-      "source": "Seeking Alpha"
+      "title": "中 외교부 \"美 반도체법안, 미중 무역 합의 심각 위배‥시행말아야\"",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWbE1RZWlxSWx6aERJVWUtT0VrSTc0WG8zZ0JYdWdEQTBQeldVZ3E0MzJFUGY3TGFydjE4SkY4WmRkeWZ3bHI4bzdYdXVVY0ZiZUZMTzNUcml0bGp5R3ZBX2xaeFdCSEdMcGZ2QXhMbkJ1NWFxQnfSAXZBVV95cUxOR1ZhbDUzdXgxOVNGVTBpTVRlTV9wS1NWdk52eG41WEVCYXNGbktjaUVjUEhsLTI4ZmJjb1NJRFhaZVpHUzBuVmdLdEcxTVQ3TjZkYW81T2h2aWR2X21zVENmN1c0ck9qUjU2Wlh2RkowU1E0ZmRR?oc=5",
+      "published": "Thu, 24 Dec 2026 09:39:24 GMT",
+      "source": "MBC 뉴스"
     },
     {
-      "title": "Prediction: This Will Be Micron's Stock Price by Year-End 2027 (Hint: It Implies Big Gains)",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZVN2Zkp0T283WU0wQ1VoX1ZfN3F2U0FodEh3ak1DV244WWY3YXNPU285ZjczTWcyRDE1UEMxYlRTWDdSNTdmTUN5clU0d3M5V29LX3JWWjJoSHg5WmVZQkxDNTBTdFFtSFQ4MEs3Nk5QY0RXQ2lIOGF3QXlvNGZZSXhLbUZDc0FjdDNPZktvRFFucUcyZXo3Ng?oc=5",
-      "published": "Tue, 22 Dec 2026 09:55:01 GMT",
-      "source": "The Motley Fool"
+      "title": "日 엘레판테크, 111억엔 투자 유치…AI 반도체 칩 간 통신 병목 해결 나선다",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzc3hRS2NBSG0tdEdXdFJhME9wUlE4LVpDb1VXYVFGZXFNVUgybF9TVUlUeEhDOC13Ul9naVEzWWVjLUlnc3h2NnNpZ1NtSnRydkJuUWl1VjdobGtmUUlUb3dpMUFqV3c?oc=5",
+      "published": "Thu, 24 Dec 2026 09:01:24 GMT",
+      "source": "인공지능신문"
     },
     {
-      "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdm9Ya1o1NjdEVlNlUUR1bTJlbW9TTW5NUGc1X0NTRDFpaTZINFNSOHhsZGZCa0xnb0ljMlZNUWJqUEdQSUpUY19ZQ3FibGFjeUFGUGtZRnNlTml6OWxEUTJMcUNyN1B1eTVJTUNEVDY2OGRQd1hsbVVaZExra3l3OGlYdGhVNHVhVUpJYnJBdXg2MVhiT0hvMUdVbFU0SklMbktfZkFqYWNOQdIBrwFBVV95cUxOcUhPTGQ0OGU5TFFWOC1ZXzhoTWxzbzg4VVZIdDVFRkg5S0l4STQ1Rzl3cVZWM0lmdnZtREdJN2pKOTVHM1JxY0p1VnFZZGZ4QVlhX3BaVTF2bkNOUHg5N0dZVWdWTnhNOVM2SVY4YndyRDFHR05WZi0zci04alFQaTF1X2ZMUlQxaFFZYmM5MjVvaTZFR1draVRINWNlcXlRTjRrQjV0Y0NvZGszODQ4?oc=5",
-      "published": "Fri, 18 Dec 2026 12:00:01 GMT",
-      "source": "CNBC"
+      "title": "[김대호 진단] 반도체 수출통제법... 미-중 무역 전면전?",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNak9VYV9GZzFHZ3VXR0JUT0VRdEpPbDRVaFhIeldTT3JuS2Z2Y0I0WDlwM2dvR2dSNFVwMVhabV9nRkNQX3Q2WUVYakNMT2F2SnJUWDZnX2hxYWh5bzBtemZsM0JSQUh6WmlheGFDb2pkSmdqSzNlc3JBTjY0ZlowamFxREg?oc=5",
+      "published": "Thu, 24 Dec 2026 23:46:58 GMT",
+      "source": "글로벌이코노믹"
     },
     {
-      "title": "Micron Just Delivered Incredible News for AMD and Intel Stock Investors for 2027",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeW11NFhoWkFNbE5kVk9iMmFDOEwxdlVLZWhMdGFfZHJER2IwSDJkUEc5SVl1a0dTZXd3b3YwTjBVRkdkaEZBVUdVQlVidWFmdXp0R293ZXZiSl8ySENxZlB4OXZfSWwwaDR5aktWTFVQTC1BX0dWVEZGX3JvYWNMOXNkZHk2a2FGbU9jMllmeHc3WUtTOUFfRy04dDJMUTRRay1Mbk5QMUt1Z0RSZUdZRU5KQlF5RHJpTHc4bzZEREQ?oc=5",
-      "published": "Tue, 22 Dec 2026 09:06:01 GMT",
-      "source": "The Motley Fool"
+      "title": "[특징주] 삼전·닉스, 트럼프 반도체 수출통제 제동에 상승 마감(종합)",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43Y2MwRnF1Wlp4Y3ZFRmFDdnJKRDFjcDA4X3h3aF94eFRzMXQxREFyR0xYSmlpYnJXX05MUEx6OXhjYkVnbXdOVHEwSGRpN193UHdJb2QtclR2cWvSAWBBVV95cUxNT3gzaC1RYXFCeXI2Nl9jSkk1Ym92MTNwZm9SR1lhMUFsTVZuejlZM2dNMEdDQWZ0QXlOdEFfTlZsWUN6b3JtNDkzZ3JDUzc1ZGxMYnl0TnRYeUd4RWxRZHk?oc=5",
+      "published": "Thu, 24 Dec 2026 07:16:57 GMT",
+      "source": "연합뉴스"
     },
     {
-      "title": "Taiwan Semiconductor Manufacturing Company Limited Reports Monthly Operational and Corporate Updates for November 2026",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbWNCdDVBUXBMZHpTN2ptbWlHTmFoVl9sdU9HQkRFeldNdzVBNWFfMkpjbGZrU1VpeWk3ZHZram1mMGprQ2s4ZE5lSVFpSjRLX29VTU5NZ3BHMkJsYVdrTDhsNkxWWVZ5Y2R6WjdhSDhleDdnVWZhOEI1djJ6TFlhR2hrcXdWczZIbmNIYl8wUWNONEtWRk1PQm5jSUQ1MHZ5N0tDOUJVVjFRUHpWRlR2eUdudzE?oc=5",
-      "published": "Wed, 23 Dec 2026 11:40:00 GMT",
-      "source": "Nasdaq"
+      "title": "트럼프 \"반도체 수출통제법 곧 서명\"…거부권 시사 하루만에 백기",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PdERNQkVkNnpTUkg2MTNfWHd1enJ4LThVaGxGQkhyanM5S3g0RDVPTnFUandtcGFIQVkzY19oUk9QNEFnelI5ZmlxWFpNWDFza1NuM2lkZ2ZWbXgyd0Z3alNKM3h5aWxk0gFuQVVfeXFMTlpQckJhYXUxNkpab2pmUlEyRXcxaWRTR19XN09aeGZucmtNUFd3TklTV3BTclMweU5rRkY4bElrb0xNRzhmaXNtUkdhVzE4Q05LRFVLb2Vnang4Skc1MkticDJBTWlYSVQ0T3JPWFE?oc=5",
+      "published": "Thu, 24 Dec 2026 23:09:59 GMT",
+      "source": "머니투데이"
     },
     {
-      "title": "How Apple’s Virginia memory deal with Micron targets cellular independence",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMGd6ZmY1UHcwU25Rai1YVFF1cFUwR1R5NGdPOUZJQTFpRWpiWXA5TVNBb2NFZnVkUVlPeEIzMnFlM3FwVUZRRkZ4T3FnNXgyWGllSTlRcHpxUTN5eFB6VnlneXZoWXVUU0hHUkM2aFlXMkU0YnhhQm91WWVzRlFxa3ViS2NOT3Rta01pd1BVcUNoa0lmWm4wQno2c3FpbEg0ZDFmZ2x6ZTQxMzBWNTQ00gG0AUFVX3lxTE1CaHhwS0wyN2NYUm9icDVWTFFVRWRpdGRic1FPUTA2STFTel85alV3Unl5dnljRTZKQzROMS1vQTkwN1ZiaThJLXVBQnFENVNhVThfSldldllOaU5wTVV3c3M4cG5CU2FrbXVWcFRIdWNkVkphNmlRUUhMSlJxWnlVSFVBd2pwZ0VaY3N4cnVYUUpyNDZwVEVVa1JOTmVrb3J3OXhsY2h5aFpWWHJ4Vzd1Z0tJcg?oc=5",
-      "published": "Wed, 23 Dec 2026 19:00:41 GMT",
-      "source": "MacDailyNews"
+      "title": "용인 반도체클러스터 시험운전 원수방류 시작...제조공정은 내년 3월부터",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmTkFjbHBnbTVCVXUzN0RGaWNDRHI3b2ZLMTY1ZHpkNWFtaGRtTW56dUdEdUdrMFNSel9STlM4Nzk0V2VzajhSM1E1U2x5VjB5eWlBbW15dHdtQXVmZm5nSFNyY1ZRVVRNM0Iwag?oc=5",
+      "published": "Thu, 24 Dec 2026 22:45:00 GMT",
+      "source": "시사안성"
     },
     {
-      "title": "Are Semiconductor ETFs at Risk as US Congress Curbs AI Chip Exports?",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb2VzbHpvZGhkRllPQlBVNzVYNHVXZE4xX0VabFl3YkgxMU04LVZyVV9MM0tUY2hWd0t6YVEzd2x1N3VqM05aM194YjR1RzdRYXhSbkhkZ0tvTXlXN19fVWctX0k5RlpRejZ3WUJZZXZ4SzY2MmN4Tjl1OVFZbWE5V2txOEl3R2FBeS1YeGxPdHQ4WUp1SW1zajRVcnBCbG9o?oc=5",
-      "published": "Wed, 23 Dec 2026 13:00:00 GMT",
-      "source": "Yahoo Finance"
+      "title": "美 자사주 매입 1600조 '사상 최대' 전망…빅테크 줄고 반도체 늘어",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zck5ERVRKaVQtRlZmM1hKYUFIZlhRR1JuNXVkLW9xQmJ0eldESmNVVUc2NkF5N1d3MXFtRFlxakRmcEhxa1VqTkNvaWhYZzJMZ19pTVRGTnlpdw?oc=5",
+      "published": "Thu, 24 Dec 2026 23:30:01 GMT",
+      "source": "한국경제"
     },
     {
-      "title": "How Micron Tech Stacks Up Against Nvidia And Broadcom",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYWxXcG1EZXVqZm9fR3ItTDBONVlNcGROalI0UUk3Mmtxejd6M3JoZmxLektOd0pmbVV1MUtyMFNqVjFHRk1Qd1BuMDJnTHYyc0k1cUMzcUtsLXpWalJYSk5HNlJMRmIybzNpcHhkSF9QS1pZcWtPNXZ2LTM1MFVaaHlIbl9zOTZESm8wVjdhWTdudGp3WjZFQmRLRHBvN1E?oc=5",
-      "published": "Wed, 23 Dec 2026 14:30:36 GMT",
-      "source": "Benzinga"
+      "title": "산타랠리 기대감…트럼프 \"수출 규제 법안 서명\" 발언에 반도체株 발목[월가 업&다운]",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2cEYtSzhNT0tnM3Y0Uy02WTJTbEF1YXBjcHg2WnNRaWE5bTQyWEx6alpETlFRZnI3eHFQM1dmckxPdVJDWHkyVUlZZml0QXJiYkV1bllWcmpGUQ?oc=5",
+      "published": "Thu, 24 Dec 2026 18:20:59 GMT",
+      "source": "한국경제"
     },
     {
-      "title": "China’s semiconductor industry calls for ‘forceful’ countermeasures against US",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWHJjXzVONkNyYXM4VmVPTHhqT1ZzNUwxRHVSNU9rdjRSc016UGNZc1lLQ0NlZDd6QUIycVphdXpYUm5zVFdaV19GT3BUNFg4bkMyanpRZGFqcFJWdzlSckhWWVhaWXVfMnRvSGtldHBZRnNHenVaUDVubERXQ2FLVVkzQWdxaURMSWY0RTNMWjBGUnJCVUFSaW1vVUcyZTJwc0NqT2FlelhkT1VLcDJCQ1Nha1FjYXVTRkVyRUM4UHQ3aUd3NGZqTHpR0gHKAUFVX3lxTE10bTh0YVBmbHNPbi1GWk9TNnRjcXJHTWxjV0ZLUkZKOFZxTFlEVVVDOTRhSjRPbk1Gb3l0aS1BTzFtd3BiRFZsR2g4cnlhQVNkdjhFenhWbEQxTWFjWHBRZENEX0xReW5ONERQRl9ZY014ZjR2R2NMcGpZVUlCMF80NUxPRXZkVXZMTUMxazhFR2RQZ2lfdjRVTkd2eUNRaEg5ejZrOWhWeURzUlQ4Zmo1NVcwQU9JRGFJYk5YNzl2Q0N3Qm9mdWRLYVE?oc=5",
-      "published": "Wed, 23 Dec 2026 01:22:12 GMT",
-      "source": "South China Morning Post"
+      "title": "반도체 투자심리 개선…코스피, 5,246에 장마감",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQT09uaW5kSGo0OFJSTkdReUd1S0hyZkZwM2ZVNzFTNkxOVDBBcDZxSzU0dllnRTJETk5ITXNQcFN0TVFobmJpRExzZ0pvUmtobFpiZVh3YU4zajNsa3kwaW91Y1dUa0E?oc=5",
+      "published": "Thu, 24 Dec 2026 10:02:00 GMT",
+      "source": "연합뉴스TV"
     }
   ],
   "manual": {
@@ -5403,7 +5403,7 @@
         "rel_ttm": null,
         "rel_fwd": null,
         "spot_premium_calc": null,
-        "soxx_close": 105.44,
+        "soxx_close": null,
         "implied_eps": null
       },
       {
@@ -5416,7 +5416,7 @@
         "rel_ttm": null,
         "rel_fwd": null,
         "spot_premium_calc": null,
-        "soxx_close": 104.84,
+        "soxx_close": null,
         "implied_eps": null
       },
       {
@@ -6183,9 +6183,7 @@
       }
     ]
   },
-  "errors": [
-    "news:Google News — HTTP Error 429: Too Many Requests"
-  ],
+  "errors": [],
   "notes": {
     "manual_fields": [
       "밸류에이션·메모리 가격은 data/manual.json에 수기로 누적한다",
